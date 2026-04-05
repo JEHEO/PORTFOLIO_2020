@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>파스퇴르</title>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="./js/prefixfree.min.js" type="text/javascript"></script>
+    <script src="./js/index.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.rawgit.com/moonspam/NanumSquare/master/nanumsquare.css">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+    <div class="bg_dot">
+        <div class="page-1">
+            <p></p>
+            <p></p>
+        </div>
+    </div>
+    <header>
+        <div class="header_top">
+            <ul class="family_site">
+                <li><a href="http://www.pasteurmall.com/index.do?SSL=Y"><img src="./img/logo_m.png" alt="파스퇴르몰"></a></li>
+                <li><a href="https://www.pasteuri.com/main/index.jsp"><img src="./img/logo_i.png" alt="파스퇴르아이"></a></li>
+            </ul>
+            <h1><a href="./index.html"><img src="./img/logo.png" alt="파스퇴르"></a></h1>
+            <aside>
+                <p>사이트맵</p>
+                <select name="lang" id="lang">
+                    <option value="KOR">KOR</option>
+                    <option value="ENG">ENG</option>
+                    <option value="CHI">CHI</option>
+                </select>
+            </aside>
+            <div class="hamburger open">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>       
+            </div>
+        </div>
+        <div class="header_bottom">
+            <ul class="gnb">
+                <li><a href="#" class="not">회사소개</a>
+                    <ul class="side_menu">
+                        <li><a href="./pasteur_sub1.html">파스퇴르소개</a></li>
+                        <li><a href="#" class="not">사업장소개</a></li>
+                        <li><a href="#" class="not">역사관</a></li>
+                    </ul>
+                </li>
+                <li><a href="#" class="not">제품소개</a>
+                    <ul class="side_menu">
+                        <li><a href="./pasteur_sub2.html">우유</a></li>
+                        <li><a href="#" class="not">유아식</a></li>
+                        <li><a href="#" class="not">발효유</a></li>
+                        <li><a href="#" class="not">음료</a></li>
+                        <li><a href="#" class="not">가공식품</a></li>
+                    </ul>
+                </li>
+                <li><a href="#" class="not">가정배달</a>
+                    <ul class="side_menu">
+                        <li><a href="./pasteur_sub3.html">가정배달안내</a></li>
+                        <li><a href="#" class="not">대리점검색</a></li>
+                    </ul>
+                </li>
+                <li><a href="#" class="not">고객센터</a>
+                    <ul class="side_menu">
+                        <li><a href="./pasteur_sub4.html">문의하기</a></li>
+                        <li><a href="#" class="not">FAQ</a></li>
+                        <li><a href="#" class="not">공지사항</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="m_aside">
+                <p><img src="./img/logo_m.png" alt="파스퇴르몰"></p>
+                <p><img src="./img/logo_i.png" alt="파스퇴르아이"></p>
+            </div>
+        </div>
+    </header>
+    <section class="main box">
+        <div>
+            <div class="slogan">
+                <div>
+                    <p>우유혁명의 산실</p>
+                    <p>국내최초 저온살균우유</p>
+                    <p><img src="./img/logo_white.png" alt="파스퇴르"></p>
+                </div>
+                <p><a href="./pasteur_sub1.html"><span>파스퇴르소개</span><img src="./img/arrow.png" alt="화살표"></a></p>
+            </div>
+            <div class="con_left">
+                <ul class="con_text">
+                    <li>
+                        <h2>건강한 저온살균</h2>
+                        <p>사람에게 해로운 균만 선택, 사멸되는 63˚C 온도를<br>
+                            일정하게 30분동안 적용하여 열처리합니다.</p>
+                    </li>
+                    <li>
+                        <h2>MSD공법</h2>
+                        <p>단계별로 온도차를 두어<br>
+                            원료들이 높은 온도에 노출되지 않도록 합니다.</p>
+                    </li>
+                    <li>
+                        <h2>최고급 원유</h2>
+                        <p>국내원유 위생등급보다 더 까다로운<br>
+                            자체 위생등급을 정해서 철저하게 관리합니다.</p>
+                    </li>
+                </ul>
+                <ul class="con_btn">
+                    <li class="con_btn1 on"></li>
+                    <li class="con_btn2"></li>
+                    <li class="con_btn3"></li>
+                </ul>
+            </div>
+            <div class="con_right">
+                <ul class="con_img">
+                    <li class="on"><img src="./img/main1.png" alt="저온살균"></li>
+                    <li><img src="./img/main2.png" alt="MSD공법"></li>
+                    <li><img src="./img/main3.png" alt="저온살균"></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="product box">
+        <div>
+            <input type="radio" id="btn1" name="chck_btn" value="1" checked>
+            <label for="btn1">우유</label>
+            <input type="radio" id="btn2" name="chck_btn" value="2">
+            <label for="btn2">유아식</label>
+            <input type="radio" id="btn3" name="chck_btn" value="3">
+            <label for="btn3">발효유</label>
+            <input type="radio" id="btn4" name="chck_btn" value="4">
+            <label for="btn4">음료</label>
+            <input type="radio" id="btn5" name="chck_btn" value="5">
+            <label for="btn5">가공식품</label>
+            <div class="con product_1">
+                <div>MILK</div>
+                <div><p>우유</p><p>앞서가는 파스퇴르의 품질원칙<br>우리아이가 우선입니다</p></div>
+                <div><img src="./img/product1.png" alt="우유"></div>
+            </div>
+            <div class="con product_2">
+                <div>BABY FOOD</div>
+                <div><p>유아식</p><p>친환경 유기농 인증 전용목장<br>1급 A원유 100%</p></div>
+                <div><img src="./img/product2.png" alt="유아식"></div>
+            </div>
+            <div class="con product_3">
+                <div>FERMENTED</div>
+                <div><p>발효유</p><p>무항생제 인증 목장원유로 만들어<br>건강함의 시작이 다릅니다</p></div>
+                <div><img src="./img/product3.png" alt="발효유"></div>
+            </div>
+            <div class="con product_4">
+                <div>DRINK</div>
+                <div><p>음료</p><p>마지막 까지 신선함을 유지하는<br>콜드체인 시스템</p></div>
+                <div><img src="./img/product4.png" alt="음료"></div>
+            </div>
+            <div class="con product_5">
+                <div>PROCESSED</div>
+                <div><p>가공식품</p><p>바른목장우유로 만들어<br>건강하고 맛있습니다</p></div>
+                <div><img src="./img/product5.png" alt="가공식품"></div>
+            </div>
+            <div class="product_btn">
+                    <div><a href="./pasteur_sub2.html"><p>더알아보기</p><p></p><p></p></a></div>
+                    <div><a href="http://www.pasteurmall.com/index.do?SSL=Y"><p>파스퇴르몰</p><p></p><p></p></a></div>
+            </div>
+
+        </div>
+    </section>
+    <section class="notice box">
+        <div>
+            <ul class="bannerFrame">
+                <li><a href="#" class="not"><div class="notice_img"><img src="./img/notice1_m.png" alt="모바일소식"><img src="./img/notice1.png" alt="소식"></div><div class="notice_text"><p>파스퇴르소식</p><p>2020년 장영실상 수상</p><p>자세히보기</p></div></a></li>
+                <li><a href="#" class="not"><div class="notice_img"><img src="./img/notice2_m.png" alt="모바일소식"><img src="./img/notice2.png" alt="소식"></div><div class="notice_text"><p>파스퇴르이벤트</p><p>아몬드 듬뿍 출시 이벤트</p><p>자세히보기</p></div></a></li>
+                <li><a href="#" class="not"><div class="notice_img"><img src="./img/notice3_m.png" alt="모바일소식"><img src="./img/notice3.png" alt="소식"></div><div class="notice_text"><p>파스퇴르소식</p><p>파스퇴르 우유와 함께!</p><p>자세히보기</p></div></a></li>
+                <li><a href="#" class="not"><div class="notice_img"><img src="./img/notice1_m.png" alt="모바일소식"><img src="./img/notice1.png" alt="소식"></div><div class="notice_text"><p>파스퇴르소식</p><p>2020년 장영실상 수상</p><p>자세히보기</p></div></a></li>
+                <li><a href="#" class="not"><div class="notice_img"><img src="./img/notice2_m.png" alt="모바일소식"><img src="./img/notice2.png" alt="소식"></div><div class="notice_text"><p>파스퇴르이벤트</p><p>아몬드 듬뿍 출시 이벤트</p><p>자세히보기</p></div></a></li>
+            </ul>
+        </div>
+        <div class="notice_btn">
+            <p class="prev"><img src="./img/notice_prev.png" alt="이전"></p>
+            <p class="next"><img src="./img/notice_next.png" alt="다음"></p>
+        </div>
+    </section>
+    <footer>
+        <div>
+            <div class="footer1">
+                <p><span>사업자정보확인</span><span>인재채용</span><span>사업장 소개</span></p>
+                <p>롯데푸드(주) 파스퇴르 서울특별시 영등포구 양평로 19길 19 <br>
+                    통신판매업신고 제 2011-서울영등포-1280호 사업자등록번호 107-81-11210</p>
+                <p><span>제품문의 및 상담 <b>1577-6330</b></span><span>분유문의 및 육아상담 <b>1588-6330</b></span></p>
+            </div>
+            <div class="footer2">
+                <select name="familysite" id="familysite">
+                    <option value="Familt Site">Familt Site</option>
+                    <option value="롯데푸드">롯데푸드</option>
+                    <option value="파스퇴르몰">파스퇴르몰</option>
+                    <option value="파스퇴르아이">파스퇴르아이</option>
+                    <option value="파스퇴르아이생각">파스퇴르아이생각</option>
+                </select>
+            </div>
+            <div class="footer3">
+                <img src="./img/logo_f.png" alt="파스퇴르"><span>&copy; lottefoods co.,ltd.  all rights reserved.</span>
+            </div>
+            <div class="footer4">
+                <ul>
+                    <li><img src="./img/facebook.jpg" alt="페이스북"></li>
+                    <li><img src="./img/twitter.jpg" alt="트위터"></li>
+                    <li><img src="./img/instagram.jpg" alt="인스타그램"></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

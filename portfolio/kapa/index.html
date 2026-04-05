@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한국체육진흥회</title>
+    <link rel="stylesheet" href="./css/fontawesome/css/all.css">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script type="text/javascript">
+    $(function(){
+        $(window).scroll(function(){
+            if( $(this).scrollTop() > 200){
+                $(".top").fadeIn();
+            }
+            else {
+                $(".top").fadeOut();
+            }
+        });
+        $(".top").click(function(){
+            $("html, body").animate({scrollTop:0},400);
+            return false;
+        })
+    });
+
+
+
+
+
+
+
+    $(function(){
+    var intv = setInterval(function(){ nextAni();}, 3500);
+        function nextAni() {
+            $(".bannerFrame").not(":animated").animate({"margin-left":"-25%"}, 500, function(){
+                $(".bannerFrame li").eq(0).appendTo($(".bannerFrame"));
+                $(".bannerFrame").css("margin-left", "0px");
+            });
+        }
+        function prevAni() {
+                $(".bannerFrame li").last().prependTo($(".bannerFrame"));
+                $(".bannerFrame").not(":animated").animate({"margin-left":"0"}, 500);
+                $(".bannerFrame").css("margin-left", "-25%");
+        }
+
+
+        $(".next").click(function(){
+            clearInterval(intv);
+            nextAni();
+            intv = setInterval(function() {nextAni();}, 3500);
+        });
+        $(".prev").click(function(){
+            clearInterval(intv);
+            prevAni();
+            intv = setInterval(function() {nextAni();}, 3500);
+        });
+
+
+
+
+
+        $(".header_bars").click(function(){
+            $(".m_gnb").css("right","0")
+        });
+        $(".header_close").click(function(){
+            $(".m_gnb").css("right","-50%")
+            $('.m_main_menu li ul').slideUp();
+        });
+
+        $('.m_main_menu > li > a').click(function(){
+            if ($(this).attr('class') != 'active'){
+            $('.m_main_menu li ul').slideUp();
+            $(this).next().slideToggle();
+            $('.m_main_menu li a').removeClass('active');
+            $(this).addClass('active');
+        }else {
+            $(this).next().slideToggle();
+        }
+    });
+
+
+
+
+
+
+    var intv = setInterval(function(){nextAni1();}, 4500);
+        function nextAni1() {
+            $(".section1Frame").not(":animated").animate({"margin-left":"-335px"}, 500, function(){
+                $(".section1Frame li").eq(0).appendTo($(".section1Frame"));
+                $(".section1Frame").css("margin-left", "0px");
+
+            });
+        }
+        function prevAni1() {
+                $(".section1Frame li").last().prependTo($(".section1Frame"));
+                $(".section1Frame").not(":animated").animate({"margin-left":"0"}, 500);
+                $(".section1Frame").css("margin-left", "-335px");
+        }
+
+
+        $("#next1").click(function(){
+            clearInterval(intv);
+            nextAni1();
+            intv = setInterval(function() {nextAni1();}, 4500);
+        });
+        $("#prev1").click(function(){
+            clearInterval(intv);
+            prevAni1();
+            intv = setInterval(function() {nextAni1();}, 4500);
+        });
+
+        
+
+
+
+
+
+
+
+
+    });
+    </script>
+
+</head>
+<body>
+    <div class="main_bg">
+        <img src="./img/main_img.jpg" alt="메인배경1">
+        <img src="./img/main_img2.jpg" alt="메인배경2">
+    </div>
+    <header>
+        <h1><a href="./index.html">logo</a></h1>
+        <nav class="gnb">
+            <ul class="main_menu">
+                <li><a href="#">협회소개</a>
+                    <ul class="sub_menu">
+                        <li><a href="#">인사말</a></li>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">CI/캐릭터</a></li>
+                        <li><a href="#">국제기구가입현황</a></li>
+                        <li><a href="#">사무국</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">대회정보</a>
+                    <ul class="sub_menu">
+                        <li><a href="./kapa_sub.html">진행중인대회</a></li>
+                        <li><a href="#">지난대회</a></li>
+                        <li><a href="#">참가신청</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">지도자교육</a>
+                    <ul class="sub_menu">
+                        <li><a href="#">걷기지도자</a></li>
+                        <li><a href="#">노르딕워킹지도자</a></li>
+                        <li><a href="#">댄스스포츠지도자</a></li>
+                        <li><a href="#">골프지도자</a></li>
+                        <li><a href="#">댄스스포츠지도자</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">운동정보</a>
+                    <ul class="sub_menu">
+                        <li><a href="#">트래킹이란</a></li>
+                        <li><a href="#">걷기건강법</a></li>
+                        <li><a href="#">걷기스트레칭</a></li>
+                        <li><a href="#">추천걷기코스</a></li>
+                        <li><a href="#">걷기자료실</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">알림마당</a>
+                    <ul class="sub_menu">
+                        <li><a href="#">공지사항</a></li>
+                        <li><a href="#">협회소식</a></li>
+                        <li><a href="#">활동앨범</a></li>
+                        <li><a href="#">자유게시판</a></li>
+                        <li><a href="#">문의하기</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <nav class="log">
+            <a href="#"><i class="fas fa-user"></i> 로그인</a>
+            <a href="#"><i class="fas fa-sign-in-alt"></i> 회원가입</a>
+        </nav>
+        <div class="header_bars"><i class="fas fa-bars"></i></div>
+
+
+        <nav class="m_gnb">
+            <div class="header_close"><i class="fas fa-times"></i></div>
+            <div class="m_illust"><img src="./img/m_menu_illust.png" alt=""></div>
+
+
+            <ul class="m_main_menu">
+                <li><a href="#">협회소개</a>
+                    <ul class="m_sub_menu">
+                        <li><a href="#">인사말</a></li>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">CI/캐릭터</a></li>
+                        <li><a href="#">국제기구가입현황</a></li>
+                        <li><a href="#">사무국</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">대회정보</a>
+                    <ul class="m_sub_menu">
+                        <li><a href="#">진행중인대회</a></li>
+                        <li><a href="#">지난대회</a></li>
+                        <li><a href="#">참가신청</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">지도자교육</a>
+                    <ul class="m_sub_menu">
+                        <li><a href="#">걷기지도자</a></li>
+                        <li><a href="#">노르딕워킹지도자</a></li>
+                        <li><a href="#">댄스스포츠지도자</a></li>
+                        <li><a href="#">골프지도자</a></li>
+                        <li><a href="#">댄스스포츠지도자</a></li>
+                    </ul>
+                </li>
+                <li ><a href="#">운동정보</a>
+                    <ul class="m_sub_menu">
+                        <li><a href="#">트래킹이란</a></li>
+                        <li><a href="#">걷기건강법</a></li>
+                        <li><a href="#">걷기스트레칭</a></li>
+                        <li><a href="#">추천걷기코스</a></li>
+                        <li><a href="#">걷기자료실</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">알림마당</a>
+                    <ul class="m_sub_menu">
+                        <li><a href="#">공지사항</a></li>
+                        <li><a href="#">협회소식</a></li>
+                        <li><a href="#">활동앨범</a></li>
+                        <li><a href="#">자유게시판</a></li>
+                        <li><a href="#">문의하기</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <nav class="m_log">
+                <a href="#">로그인</a>
+                <a href="#">회원가입</a>
+            </nav>
+    
+        </nav>
+
+
+
+    </header>
+    <section class="main">
+        <div class="union_mobile">
+            <div class="union_con">
+                <p>
+                    <span>국제기구 가입현황</span>
+                    <span>동아시아플라워워킹리그</span>
+                    <span>환태평양걷기연맹</span>
+                    <span>국제걷기연맹</span>
+                    <span>국제시민스포츠연맹</span>
+                    <span>아시아시민스포츠연맹</span>
+                    <span>국제시민스포츠올림피아드</span>
+                </p>
+            </div>
+            <div class="union_arrow">
+                &nbsp;&nbsp;<i class="fas fa-angle-double-right"></i>
+            </div>
+        </div>     
+        <div class="main_con">
+            <div class="union">
+                <div><img src="./img/union_1_1.png" alt="국제기구가입현황"></div>
+                <div><img src="./img/union_1_2.png" alt="동아시아플라워"></div>
+                <div><img src="./img/union_1_3.png" alt="환태평양"></div>
+                <div><img src="./img/union_1_4.png" alt="국제"></div>
+                <div><img src="./img/union_1_5.png" alt="국제시민"></div>
+                <div><img src="./img/union_1_6.png" alt="아시아시민"></div>
+                <div><img src="./img/union_1_7.png" alt="국제시민스포츠"></div>
+            </div>   
+            <div class="right">
+                <p class="slogan">맑고 밝은 건강한 사회를 만드는<br>
+                <span>한국체육진흥회</span></p>
+                <ul class="aside_menu">
+                <li><span>대회정보</span><a href="./kapa_sub.html">More <i class="fas fa-angle-double-right"></i></a> </li>
+                <li><span>참가신청</span><a href="#">More <i class="fas fa-angle-double-right"></i></a></li>
+                <li><span>활동앨범</span><a href="#">More <i class="fas fa-angle-double-right"></i></a></li>
+                <li><span>표창제도</span><a href="#">More <i class="fas fa-angle-double-right"></i></a></li>
+                <li><span>기록조회</span><a href="#">More <i class="fas fa-angle-double-right"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="section1">
+        <h2>대회정보</h2>
+        <p><i class="fas fa-circle"></i><i class="fas fa-circle"></i><i class="fas fa-circle"></i></p>
+        <ul class="section1Frame">
+            <li>
+                <p>
+                    <span>제18회 서울국제걷기대회</span>
+                    <span>
+                        일시 : 2020.09.05~09.06<br>
+                        장소 : 서울한옥마을<br>
+                        주최 : 사단법인 한국체육진흥회<br>
+                        협찬 : 프로스펙스
+                    </span>
+                    <button class="btn1">More</button>
+                </p>
+                <div><img src="./img/section1_07.jpg" alt="대회정보1"></div>
+            </li>
+            <li>
+                <p>
+                    <span>제23회 서귀포유채꽃국제걷기대회</span>
+                    <span>
+                        일시 : 2021.03.27~03.28<br>
+                        장소 : 제주월드컵경기장<br>
+                        주최 : 사단법인 한국체육진흥회<br>
+                        협찬 : 프로스펙스
+                    </span>
+                    <button class="btn1">More</button>
+                </p>
+                <div><img src="./img/section1_01.jpg" alt="대회정보1"></div>
+            </li>
+            <li>
+                <p>
+                    <span>제10회 순천만ECO국제걷기대회</span>
+                    <span>
+                        일시 : 2020.09.12~09.13<br>
+                        장소 : 장대공원(전남 순천시)<br>
+                        주최 : 사단법인 한국체육진흥회<br>
+                        협찬 : 프로스펙스
+                    </span>
+                    <button class="btn1">More</button>
+                </p>
+                <div><img src="./img/section1_02.jpg" alt="대회정보2"></div>
+            </li>
+            <li id="section1_main">
+                <p>
+                    <span>제11회 한국걷기왕선발대회</span>
+                    <span>
+                        일시 : 2020.01.01~11.30<br>
+                        장소 : 전국 일원<br>
+                        주최 : 사단법인 한국체육진흥회<br>
+                        협찬 : 프로스펙스
+                    </span>
+                    <button class="btn1">More</button>
+
+                </p>
+                <div><img src="./img/section1_03.jpg" alt="대회정보3"></div>
+            </li>
+            <li>
+                <p>
+                    <span>코리안컵 지정코스걷기</span>
+                    <span>
+                        일시 : 2020.01.01~10.31<br>
+                        장소 : 전국 일원<br>
+                        주최 : 사단법인 한국체육진흥회<br>
+                        주관 : 한국시민스포츠연맹
+                    </span>
+                    <button class="btn1">More</button>
+                </p>
+                <div><img src="./img/section1_04.jpg" alt="대회정보4"></div>
+            </li>
+            <li>
+                <p>
+                    <span>120km 무박만세걷기</span>
+                    <span>
+                        일시 : 2021.02.27~02.28<br>
+                        장소 : 서울탑골공원-청계한빛광장<br>
+                        주최 : 사단법인 한국체육진흥회<br>
+                        협찬 : 프로스펙스
+                    </span>
+                    <button class="btn1">More</button>
+                </p>
+                <div><img src="./img/section1_05.jpg" alt="대회정보5"></div>
+            </li>
+            <li>
+                <p>
+                    <span>제17회 설악국제트레킹대회</span>
+                    <span>
+                        일시 : 2021.06.12~06.13<br>
+                        장소 : 속초시 설악동 B지구 광장<br>
+                        주최 : 사단법인 한국체육진흥회<br>
+                        협찬 : 프로스펙스
+                    </span>
+                    <button class="btn1">More</button>
+                </p>
+                <div><img src="./img/section1_06.jpg" alt="대회정보5"></div>
+            </li>
+        </ul>
+        <div><i id="prev1" class="fas fa-chevron-left"></i><i id="next1" class="fas fa-chevron-right"></i></div>
+    </section>
+    <section class="section2">
+        <div>
+            <h2>트래킹이란?</h2>
+            <p>
+                <span>트래킹은 원래 남아프리카 원주민들이 달구지를 타고 집단이주하던 것에서 유래된 것으로<br>
+                    지금은 또 다른 말로는  "집단 여행, 탐험" 또는 "도보여행"이란 말로도 쓰이고 있다. 
+                </span>
+                <span>
+                    트레킹은 해발 5,000m를 기준하여 히말라야 산악 지역에서<br>
+                    해발 5,000m이하의 산야를 도보여행하는 것을 의미한다.
+                </span>
+            </p>
+            <div class="section2_icon">
+                <a href="#"><p><span>&nbsp; 걷기건강법</span></p></a>
+                <a href="#"><p><span>&nbsp; 걷기스트레칭</span></p></a>
+                <a href="#"><p><span>&nbsp; 추천걷기코스</span></p></a>
+            </div>
+        </div>
+        <div class="section2_illust"></div>
+    </section>
+    <section class="section3">
+        <div>
+            <div>
+            <h3>공지사항</h3><i class="fas fa-plus"></i>
+            <ul class="notice">
+                <li><span>418차 일요걷기는 몽마르뜨길 걷기</span><span>07-19</span></li>
+                <li><span>제611차 나그네방랑길은 5대궁길 걷기</span><span>07-17</span></li>
+                <li><span>[417차 일요걷기-자유센터길]걷기</span><span>07-13</span></li>
+                <li><span>[국제시민스포츠연맹 이벤트]안내</span><span>07-12</span></li>
+                <li><span>백의종군길 완보 기행록 소개</span><span>06-17</span></li>
+            </ul>
+            </div>
+            <div>
+            <h3>협회소식</h3><i class="fas fa-plus"></i>
+            <ul class="news">
+                <li><span>418차 일요걷기는 몽마르뜨길 걷기</span><span>07-19</span></li>
+                <li><span>제611차 나그네방랑길은 5대궁길 걷기</span><span>07-17</span></li>
+                <li><span>[417차 일요걷기-자유센터길]걷기</span><span>07-13</span></li>
+                <li><span>[국제시민스포츠연맹 이벤트]안내</span><span>07-12</span></li>
+                <li><span>백의종군길 완보 기행록 소개</span><span>06-17</span></li>
+            </ul>
+            </div>  
+        </div>
+    </section>
+    <section class="section4">
+        <h2>활동앨범</h2>
+        <p><i class="fas fa-circle"></i><i class="fas fa-circle"></i><i class="fas fa-circle"></i></p>
+        <div class="photo">
+            <ul class="bannerFrame">
+                <li><div><img src="./img/section4_01.png" alt="활동사진"></div><span>제26회 대만국제걷기대회 웰컴파티</span></li>
+                <li><div><img src="./img/section4_02.png" alt="활동사진"></div><span>정조대왕효행길 만안교에서 11.20</span></li>
+                <li><div><img src="./img/section4_03.png" alt="활동사진"></div><span>제3회 9.28 서울수복기념</span></li>
+                <li><div><img src="./img/section4_04.png" alt="활동사진"></div><span>제3회 9.28 서울수복기념</span></li>
+                <li><div><img src="./img/section4_05.png" alt="활동사진"></div><span>평화의길 메세지 전달</span></li>
+                <li><div><img src="./img/section4_06.png" alt="활동사진"></div><span>3.1절 기념 120km 무박 만세걷기</span></li>
+            </ul>
+        </div>
+        <div class="arrow"><i class="fas fa-chevron-left prev"></i><i class="fas fa-chevron-right next"></i></div>
+
+    </section>
+    <footer>
+        <div>
+            <p class="f_logo">푸터로고</p>
+            <div class="copyright">
+                서울시 중구 마른내로 155 금호트윈오피스텔 2동 702호&nbsp;&nbsp;&nbsp;<br>
+                Tel : 02.2272.2077&nbsp;&nbsp;&nbsp;Fax : 02.2272.2078&nbsp;&nbsp;&nbsp;E-mail : kapa7077@korea.com<br>
+                사단법인 한국체육진흥회&nbsp;&nbsp;&nbsp;회장 : 선상규&nbsp;&nbsp;&nbsp;고유번호 : 108-82-31235<br>
+                COPYRIGHT 2006 KAPA ALL RIGHT RESERVED
+            </div>
+            <p class="f_last">본 회는 기획재정부 지정 기부금단체입니다</p>
+        </div>
+    </footer>
+    <div class="top"><i class="fas fa-caret-up"></i>TOP</div>
+</body>
+</html>

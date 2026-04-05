@@ -1,0 +1,881 @@
+@charset "utf-8";
+@font-face { font-family: 'LotteMartDream'; font-style: normal; font-weight: 400; src: url('//cdn.jsdelivr.net/korean-webfonts/1/corps/lottemart/LotteMartDream/LotteMartDreamMedium.woff2') format('woff2'), url('//cdn.jsdelivr.net/korean-webfonts/1/corps/lottemart/LotteMartDream/LotteMartDreamMedium.woff') format('woff'); } 
+.lottemartdream * { font-family: 'LotteMartDream', sans-serif; }
+* {font-family: 'NanumSquare', sans-serif;}
+a {text-decoration: none; color: rgb(80,80,80);}
+
+header {
+    width: 100%;
+    margin-bottom: 10px;
+}
+header>div {
+    display: flex;
+    width: 95%; max-width: 1320px;
+    margin: auto;
+}
+header>div>h1 {
+    text-indent: -5000px;
+    justify-content: space-between;
+}
+header>div>h1>a {
+    width: 166px;
+    height: 65px;
+    display: block;
+    background-image: url(../img/logo.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: 50%;
+    margin: 20px 0;
+}
+header>div>.gnb {
+    flex: 1;
+    z-index: 10;
+}
+header>div>.gnb>ul {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    margin: 0 50px 0 50px;
+}
+header>div>.gnb>ul>li {
+    width: 20%;
+    height: 50px;
+}
+header>div>.gnb>ul>li>a {
+    text-align: center;
+    line-height: 50px;
+    display: block;
+    font-weight: bold;
+    font-family: 'LotteMartDream' !important;
+}
+header>div>.log {
+    padding: 45px 0;
+    display: flex;
+}
+header>div>.log>i {
+    display: none;
+}
+header>div>.log>a {
+    display: block;
+    font-size: 14px;
+    margin-left: 20px;
+    line-height: 20px;
+    font-family: 'LotteMartDream' !important;
+}
+header>div>.log>a:hover {
+    color: rgb(0,70,150);
+}
+header>div>.gnb .gnb_sub {
+    width: 100%;
+}
+header>div>.gnb .gnb_sub a {
+    display: none;
+    font-size: 12px;
+    text-align: center;
+    line-height: 30px;
+    padding: 5px 10px;
+    background-color: rgba(0,70,150,1);
+}
+.gnb_sub>li:first-child>a {
+    border-radius: 10px 10px 0 0;
+}
+.gnb_sub>li:last-child>a {
+    border-radius: 0 0 10px 10px;
+}
+
+header>div>.gnb>ul>li:hover a {
+    color: rgb(0,70,150);
+}
+header>div>.gnb>ul>li:hover .gnb_sub a {
+    display: block;
+    color: rgba(255,255,255,0.5);
+}
+.gnb_sub a:hover {
+    color: white !important;
+    font-weight: bold;
+}
+header>div>.gnb>ul>li {
+    position: relative;
+}
+.ball {
+    position: absolute; top: -10px; left: 50%;
+    width: 7px; height: 7px;
+    background-color: white;
+    border-radius: 3.5px;
+    transition: .3s;
+}
+header>div>.gnb>ul>li:hover .ball {
+    top: -5px;
+    background-color: rgb(0,70,150);
+}
+
+
+@media (max-width: 1150px) {
+    header>div>.gnb {
+        order: 1;
+        flex:1 1 100%;
+    }
+    header>div>.gnb>ul {
+        margin: 0;
+        padding: 0 0 30px 0;
+    }
+    header>div {
+        flex-wrap: wrap;
+    }
+    header>div>.log {
+        flex: 1 1 calc(100% - 166px);
+        text-align: right;
+        justify-content: flex-end
+    }
+}
+@media (max-width: 800px) {
+    .gnb {
+        display: none;
+    }
+    header>div>.log>i {
+        display: block;
+        color: rgba(0,70,150,1);
+        margin-left: 20px;
+        line-height: 20px;
+    }
+    header>div>.log>a {
+        font-size: 10px;
+    }
+    header>div>h1>a {
+    height: 50px;
+    }
+        
+}
+
+
+
+
+
+
+
+
+
+/* header영역 끝 */
+
+section {
+    background-image: url(../img/main_img.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: 10%;
+}
+.main {
+    width: 95%; max-width: 1320px;
+    margin: auto;
+    display: flex;
+}
+
+
+@media (max-width: 1150px) {
+    section {
+        background-size: 800px;
+        background-position: -10%;
+    }
+}
+@media (max-width: 950px) {
+    section {
+        background-size: 620px;
+        background-position: -10%;
+    }
+}
+@media (max-width: 800px) {
+    section {
+        background-size: 600px;
+        background-position: -70px 0;
+    }
+    .main {
+        flex-wrap: wrap;
+    }
+    
+    
+}
+
+
+
+
+
+
+
+
+
+
+/* 애니메이션 */
+.animation {
+    position: absolute; top: 0; left: 0;
+    width: 100%; height: 900px;
+    max-width: 1320px;
+    overflow: hidden;
+    z-index: -10;
+
+}
+.animation p {
+    position: absolute; 
+}
+.animation p:nth-child(1) {
+    width: 15px; height: 15px; border-radius: 50%;
+    background-color: rgb(155,200,20);
+    animation-name: move1;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+.animation p:nth-child(2) {
+    width: 30px; height: 30px; border-radius: 50%;
+    background-color: rgb(250,180,0);
+    animation-name: move2;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+.animation p:nth-child(3) {
+    width: 25px; height: 25px; border-radius: 50%;
+    background-color: rgb(60,130,200);
+    animation-name: move3;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+.animation p:nth-child(4) {
+    width: 20px; height: 20px; border-radius: 50%;
+    background-color: rgb(255,80,70);
+    animation-name: move4;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+.animation p:nth-child(5) {
+    width: 25px; height: 25px; border-radius: 50%;
+    background-color: rgb(155,200,20);
+    animation-name: move5;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes move1 {
+    0% {top: 300px; left: 300px; opacity: 0;}
+    50% {opacity: 0.5;}
+    100% {top: 150px; left: 150px; opacity: 0;}
+}
+@keyframes move2 {
+    0% {top: 300px; left: 600px; opacity: 0;}
+    50% {opacity: 0.5;}
+    100% {top: 200px; left: 700px; opacity: 0;}
+}
+@keyframes move3 {
+    0% {top: 500px; left: 400px; opacity: 0;}
+    50% {opacity: 0.5;}
+    100% {top: 250px; left: 800px; opacity: 0;}
+}
+@keyframes move4 {
+    0% {top: 250px; left: 350px; opacity: 0;}
+    50% {opacity: 0.5;}
+    100% {top: 150px; left: 300px; opacity: 0;}
+}
+@keyframes move5 {
+    0% {top: 250px; left: 410px; opacity: 0;}
+    50% {opacity: 0.5;}
+    100% {top: 80px; left: 360px; opacity: 0;}
+}
+.animation {
+    width: 100%;
+    overflow: hidden;
+}
+
+
+
+
+
+
+
+
+/* main left영역 시작 */
+
+
+
+.left {
+    /* border: 1px solid; */
+    margin-right: 30px;
+    width: 65%;
+    text-align: right;
+    position: relative;
+}
+.left .slogan {
+    font-family: 'LotteMartDream' !important;
+    font-size: 20px;
+    color: rgb(100, 100, 100);
+    position: absolute; top: 150px; right: 0;
+    text-shadow: 1px 1px 3px rgb(255, 255, 255);
+}
+.left .slogan i {
+    color: rgb(0,70,150);
+}
+.left .slogan p:last-child {
+    font-size: 60px;
+    color: rgb(0,70,150);
+    font-weight: bold;
+    margin: 10px 0 ;
+}
+
+.left .icon {
+    position: absolute; top: 260px; right: 0;
+    display: flex;
+}
+.left .icon p {
+    width: 80px; height: 80px;
+    border-radius: 50px;
+    margin-left: 15px;
+    text-align: center;
+    background-color: white;
+    transition: .2s;
+    position: relative;
+}
+.left .icon p:nth-child(1):hover {
+    background-color: rgb(60,130,200);
+}
+.left .icon p:nth-child(1):hover span {
+    color: white;
+}
+.left .icon p:nth-child(2):hover {
+    background-color: rgb(250,180,0);
+}
+.left .icon p:nth-child(2):hover span {
+    color: white;
+}
+.left .icon p:nth-child(3):hover {
+    background-color: rgb(155,200,20);
+}
+.left .icon p:nth-child(3):hover span {
+    color: white;
+}
+.left .icon p:nth-child(4):hover {
+    background-color: rgb(255,80,70);
+}
+.left .icon p:nth-child(4):hover span {
+    color: white;
+}
+
+
+
+
+.left .icon p i {
+    font-size: 50px;
+    line-height: 80px;
+    display: block;
+}
+.left .icon p span{
+    /* color: transparent; */
+    width: 100px;
+    font-size: 13px;
+    font-weight: bold;
+    color: transparent;
+    position: absolute; top: 42%; left: 50%;
+    transform: translate(-50%);
+}
+.left .icon p:nth-child(1) {
+    border: 10px solid rgb(60,130,200);
+    color: rgb(60,130,200);
+}
+.left .icon p a:nth-child(1) {
+    color: rgb(60,130,200);
+}
+.left .icon p:nth-child(2) {
+    border: 10px solid rgb(250,180,0);
+    color: rgb(250,180,0);
+}
+.left .icon p:nth-child(3) {
+    border: 10px solid rgb(155,200,20);
+    color: rgb(155,200,20);
+}
+.left .icon p:nth-child(4) {
+    border: 10px solid rgb(255,80,70);
+    color: rgb(255,80,70);
+}
+
+
+
+.left .time {
+    position: absolute; top: 410px; right: 0;
+}
+.left .time .time_top{
+    position: absolute; right: 0;
+    width: 120px; height: 30px;
+    border-radius: 15px;
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    text-align: center;
+    line-height: 30px;
+    font-family: 'LotteMartDream' !important;
+    transition: .1s;
+
+}
+.time_drop {
+    position: absolute; top: 30px; right: 0;
+    width: 120px; height: 0;
+    text-align: center;
+    background-color: transparent;
+    border-radius: 0 0 20px 20px;
+    font-size: 14px;
+    color: rgb(80,80,80);
+    line-height: 1.4;
+    overflow: hidden;
+    transition: .3s;
+}
+.left .time .time_drop p:nth-child(1) {
+    margin: 10px 0;
+}
+.left .time .time_drop p:nth-child(2) {
+    margin: 10px 0;
+}
+.left .time .time_drop p:nth-child(3) {
+    margin: 10px 0;
+    font-size: 12px;
+    font-weight: bold;
+    color: rgb(0,70,150);
+}
+.left .time .time_drop p span:first-child {
+    font-size: 12px;
+}
+.left .time .time_drop p span:last-child {
+    font-size: 16px;
+    font-weight: bold;
+}
+.left .time .time_drop button {
+    width: 80px; height: 20px;
+    border-radius: 10px;
+    border: rgb(80,80,80);
+    background-color: white;
+    color: rgb(80,80,80);
+    position: absolute; bottom: 15px; left: 50%;
+    transform: translate(-50%);
+}
+.time_top:hover {
+    border-radius: 15px 15px 0 0 !important;
+}
+.time_top:hover .time_drop {
+    width: 120px; height: 170px;
+    background-color: rgba(230,230,230,0.9);
+}
+
+
+@media (max-width: 800px) {
+    .left {
+        margin-right: 20px;
+        width: 100%; height: 480px;
+    }
+    .left .slogan i {
+        color: rgb(0,70,150);
+    }
+    .left .slogan p:last-child {
+        font-size: 60px;
+        color: rgb(0,70,150);
+        font-weight: bold;
+        margin: 10px 0 ;
+    }
+
+
+    .left .slogan {
+        font-size: 16px;
+        position: absolute; top: 110px; right: 0;
+    }
+    .left .slogan p:last-child {
+        font-size: 50px;
+    }
+    .left .icon {
+        position: absolute; top: 200px; right: 0;
+    }
+    .left .icon p {
+        width: 50px; height: 50px;
+        border-radius: 50px;
+        margin-left: 10px;
+    }    
+    .left .icon p i {
+        font-size: 35px;
+        line-height: 50px;
+    }
+    .left .icon p span{
+        width: 100px;
+        font-size: 10px;
+    }
+    .left .icon p:nth-child(1) {
+        border: 7px solid rgb(60,130,200);
+    }
+    .left .icon p:nth-child(2) {
+        border: 7px solid rgb(250,180,0);
+    }
+    .left .icon p:nth-child(3) {
+        border: 7px solid rgb(155,200,20);
+    }
+    .left .icon p:nth-child(4) {
+        border: 7px solid rgb(255,80,70);
+    }
+    
+    .left .time {
+        position: absolute; top: 290px; right: 0;
+    }
+    .left .time .time_top{
+        width: 120px; height: 25px;
+        color: white;
+        line-height: 25px;
+        font-size: 14px;
+    }
+    .time_drop {
+        position: absolute; top: 25px; right: 0;
+    }
+    .left .time .time_drop p:nth-child(1) {
+        margin: 10px 0 5px 0;
+    }
+    .left .time .time_drop p:nth-child(2) {
+        margin: 3px 0;
+    }
+    .left .time .time_drop p:nth-child(3) {
+        margin: 5px 0;
+        font-size: 10px;
+    }
+    .left .time .time_drop p span:first-child {
+        font-size: 10px;
+    }
+    .left .time .time_drop button {
+        width: 80px; height: 20px;
+        border-radius: 10px;
+        border: rgb(80,80,80);
+        background-color: white;
+        color: rgb(80,80,80);
+        position: absolute; bottom: 10px; left: 50%;
+        transform: translate(-50%);
+    }
+    .time_top:hover .time_drop {
+        width: 120px; height: 150px;
+        background-color: rgba(230,230,230,0.9);
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* main left영역 끝 */
+
+
+
+
+
+
+
+/* main right영역 시작 */
+.right {
+    width: 35%;
+    background-color: rgba(255,255,255,0.5);
+}
+.right>div {
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    padding: 30px 20px;
+    position: relative;
+}
+.right i {
+    font-size: 20px;
+    color: #999;
+    position: absolute; top: 30px; right: 20px;
+    transition: .3s;
+}
+.right i:hover {
+    transform: rotate(45deg);
+    color: rgb(0,70,150);
+}
+
+.right1>h2, .right2>h2 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: rgb(80,80,80);
+    font-family: 'LotteMartDream' !important;
+}
+
+.right3>h2 {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    font-family: 'LotteMartDream' !important;
+}
+
+
+.right1 ul {
+    display: flex;
+    justify-content: space-between;
+}
+.right1 ul li{
+    width: 30%;
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+.right1 ul li div {
+    text-align: center;
+    font-size: 12px;
+    height: 150px;
+    color: transparent;
+    transition: .2s;
+    border-radius: 10px;
+}
+.right1 ul li div b {
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 2;
+}
+.right1 ul li:hover div {
+    background-color: rgba(0,0,0,0.5);
+}
+.right1 ul li:hover div span {
+    display: inline-block;
+    margin-top: 50px;
+    color: white;
+
+}
+.right1 ul li:nth-child(1) {
+    background-image: url(../img/right1_bg1.png);
+}
+.right1 ul li:nth-child(2) {
+    margin: 0 10px;
+    background-image: url(../img/right1_bg2.png);
+}
+.right1 ul li:nth-child(3) {
+    background-image: url(../img/right1_bg3.png);
+}
+
+
+
+
+.right2 {
+    margin: 20px 0;
+    background-color: rgba(255,255,255,0.5);
+}
+.right2>div {
+    border-top: 1px solid rgb(80,80,80);
+    padding-top: 20px;
+}
+.right2>div p {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: no-wrap;
+}
+.right2>div p:nth-child(2),
+.right2>div p:nth-child(3) {
+    margin: 20px 0;
+}
+.right2>div p .notice {
+    font-size: 14px;
+    color: rgb(80,80,80);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex: 1;
+}
+.right2>div p .notice_day {
+    font-size: 14px;
+    color: #999;
+    text-align: right;
+    width: 80px;
+}
+
+
+
+.right3 {
+    background-image: url(../img/right3_bg.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.right3 div {
+    display: flex;
+}
+.right3 p {
+    width: 50px; height: 50px;
+    border-radius: 30px;
+    background-color: white;
+    margin-left: 10px;
+    text-align: center;
+    line-height: 50px;
+    font-size: 12px;
+    font-weight: bold;
+    color: rgb(80,80,80);
+    transition: .2s;
+}
+.right3 p:hover {
+    background-color: rgb(0,70,150);
+    color: white;
+}
+
+
+@media (max-width: 950px) {
+    .right>div {
+        border: 1px solid lightgray;
+        border-radius: 10px;
+        padding: 20px 15px;
+    }   
+    .right i {
+        font-size: 15px;
+        color: #999;
+        position: absolute; top: 20px; right: 20px;
+    }
+    .right1>h2, .right2>h2 {
+        font-size: 15px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: rgb(80,80,80);
+        font-family: 'LotteMartDream' !important;
+    }
+    .right3>h2 {
+        font-size: 15px;
+        font-weight: bold;
+        color: white;
+        font-family: 'LotteMartDream' !important;
+    }
+    .right1 ul li{
+        height: 100px;
+    }
+    .right1 ul li div {
+        font-size: 8px;
+        height: 100px;
+    }
+    .right1 ul li div b {
+        font-size: 9px;
+    }
+    .right2>div p:nth-child(2),
+    .right2>div p:nth-child(3) {
+        margin: 12px 0;
+    }
+    .right2>div p .notice {
+        font-size: 12px;
+    }
+    .right2>div p .notice_day {
+        font-size: 12px;
+        width: 70px;
+    }  
+    .right3 p {
+        width: 40px; height: 40px;
+        border-radius: 20px;
+        line-height: 40px;
+        font-size: 10px;
+    }
+    .right1 ul li:hover div span {
+        margin-top: 35px;
+
+    }    
+    
+}
+
+
+@media (max-width: 800px) {
+    .right {
+        width: 100%;
+        background-color: rgba(255,255,255,0.5);
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+    width: 100%;
+    margin-top: 50px;
+    background-color: #eaeaea;
+}
+footer .footer_top {
+    background-color: #999;
+}
+footer .footer_top>div {
+    width: 95%; max-width: 1320px;
+    margin: auto; padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+}
+footer .footer_top>div>p {
+    font-size: 14px;
+    color: white;
+}
+footer .footer_top>div>p span:nth-child(2)::before,
+footer .footer_top>div>p span:nth-child(2)::after {
+    content: "|";
+    display: inline-block;
+    padding: 0 8px;
+}
+footer .footer_top>div>div {
+    color: white;
+}
+footer .footer_top>div>div select {
+    width: 160px;
+    margin-left: 10px;
+}
+footer .footer_bottom {
+    display: flex;
+    margin: auto;
+    max-width: 1320px; 
+    justify-content: center;
+    font-size: 12px;
+    color: rgb(80,80,80);
+    line-height: 1.5;
+    padding: 30px;
+}
+footer .footer_bottom>p:first-child {
+    width: 200px; height: 55px;
+    background-image: url(../img/f_logo.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    text-indent: -5000px;
+    border-right: 1px solid;
+    margin-right: 20px;
+}
+
+
+@media (max-width: 950px) {
+    footer .footer_bottom {
+        flex: 1;
+        font-size: 10px;
+        line-height: 1.5;
+        padding: 30px;
+    }
+    @media (max-width: 800px) {
+        footer .footer_top>div>p {
+            font-size: 12px;
+        }
+        footer .footer_top>div>div {
+            font-size: 12px;
+        }
+        footer .footer_top>div>div select {
+            width: 120px;
+        }
+        footer .footer_bottom {
+            letter-spacing: -0.5px;
+            padding: 20px;
+        }
+        footer .footer_bottom>p:first-child {
+            margin-right: 10px;
+        }
+        
+    }
+
+    
+}

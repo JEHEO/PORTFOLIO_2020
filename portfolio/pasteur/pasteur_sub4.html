@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>파스퇴르 문의하기</title>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="./js/prefixfree.min.js" type="text/javascript"></script>
+    <script src="./js/pasteur_sub.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.rawgit.com/moonspam/NanumSquare/master/nanumsquare.css">
+    <link rel="stylesheet" href="./css/pasteur_sub4.css">
+</head>
+<body>
+    <header>
+        <div class="header_top">
+            <ul class="family_site">
+                <li><a href="http://www.pasteurmall.com/index.do?SSL=Y"><img src="./img/logo_m.png" alt="파스퇴르몰"></a></li>
+                <li><a href="https://www.pasteuri.com/main/index.jsp"><img src="./img/logo_i.png" alt="파스퇴르아이"></a></li>
+            </ul>
+            <h1><a href="./index.html"><img src="./img/logo.png" alt="파스퇴르"></a></h1>
+            <aside>
+                <p>사이트맵</p>
+                <select name="lang" id="lang">
+                    <option value="KOR">KOR</option>
+                    <option value="ENG">ENG</option>
+                    <option value="CHI">CHI</option>
+                </select>
+            </aside>
+            <div class="hamburger open">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>       
+            </div>
+        </div>
+        <div class="header_bottom">
+            <ul class="gnb">
+                <li><a href="#" class="not">회사소개</a>
+                    <ul class="side_menu">
+                        <li><a href="./pasteur_sub1.html">파스퇴르소개</a></li>
+                        <li><a href="#" class="not">사업장소개</a></li>
+                        <li><a href="#" class="not">역사관</a></li>
+                    </ul>
+                </li>
+                <li><a href="#" class="not">제품소개</a>
+                    <ul class="side_menu">
+                        <li><a href="./pasteur_sub2.html">우유</a></li>
+                        <li><a href="#" class="not">유아식</a></li>
+                        <li><a href="#" class="not">발효유</a></li>
+                        <li><a href="#" class="not">음료</a></li>
+                        <li><a href="#" class="not">가공식품</a></li>
+                    </ul>
+                </li>
+                <li><a href="#" class="not">가정배달</a>
+                    <ul class="side_menu">
+                        <li><a href="./pasteur_sub3.html">가정배달안내</a></li>
+                        <li><a href="#" class="not">대리점검색</a></li>
+                    </ul>
+                </li>
+                <li class="on"><a href="#" class="not">고객센터</a>
+                    <ul class="side_menu">
+                        <li><a href="./pasteur_sub4.html">문의하기</a></li>
+                        <li><a href="#" class="not">FAQ</a></li>
+                        <li><a href="#" class="not">공지사항</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="m_aside">
+                <p><img src="./img/logo_m.png" alt="파스퇴르몰"></p>
+                <p><img src="./img/logo_i.png" alt="파스퇴르아이"></p>
+            </div>
+        </div>
+    </header>
+    <section class="sub_top">
+        <div>
+            <p><span>홈</span><span>고객센터</span><span>문의하기</span></p>
+        </div>
+    </section>
+    <section class="sub_title">
+        <div>
+            <ul>
+                <li class="on">문의하기</li>
+                <li>FAQ</li>
+                <li>공지사항</li>
+            </ul>
+            <h2>
+                <span>파스퇴르는<b> 고객님의 의견</b>을</span>
+                <span><b>소중히 </b>생각합니다</span>
+            </h2>
+        </div>
+    </section>
+    <section class="sub_con">
+        <div class="sub_con1">
+            <div class="text">
+                <p>개인정보수집동의서</p>
+                <p>
+                    개인정보의 수집 및 이용목적<br>
+                    당사가 제공하는 서비스 및 이벤트 불만처리 등 민원처리, 고지사항 전달<br>
+                    수집하는 개인정보의 항목<br>
+                    성명, E-mail, 전화번호 또는 휴대전화번호<br>
+                    <br>
+                    개인정보의 보유 및 이용기간<br>
+                    관계법률에 의해 아래의 기간 동안 보유합니다.<br>
+                    소비자의 불만 또는 분쟁처리에 관한 기록 : 3년간(전자상거래 등에서의 소비자보호에 관한 법률)
+                </p>
+            </div>
+            <div class="radio">
+                <input type="radio" id="agree" name="agree">
+                <label for="agree">동의합니다.</label>
+                <input type="radio" id="disagree" name="agree" checked>
+                <label for="disagree">동의하지 않습니다.</label>
+            </div>
+        </div>
+        <div class="sub_con2">
+            <table>
+                <tr>
+                    <th>문의유형</th>
+                    <td>
+                        <select name="type" id="type">
+                            <option value="선택">선택</option>
+                            <option value="제품문의">제품문의</option>
+                            <option value="가정배달">가정배달</option>
+                            <option value="기타">기타</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <th>이름</th>
+                    <td>
+                        <input type="text">
+                    </td>
+                </tr>
+                <tr>
+                    <th>전화번호</th>
+                    <td>
+                        <select name="tel" id="tel">
+                            <option value="010">010</option>
+                            <option value="011">011</option>
+                            <option value="017">017</option>
+                        </select> - <input type="tel"> - <input type="tel">
+                    </td>
+                </tr>
+                <tr>
+                    <th>이메일</th>
+                    <td>
+                        <input type="email"> @ 
+                        <select name="email" id="email">
+                            <option value="선택">선택</option>
+                            <option value="naver.com">naver.com</option>
+                            <option value="daum.net">daum.net</option>
+                            <option value="hanmail.net">hanmail.net</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <th>답변방법</th>
+                    <td>
+                        <input type="radio" id="ansT" name="ans" checked>
+                        <label for="ansT">전화답변</label>
+                        <input type="radio" id="ansE" name="ans">
+                        <label for="ansE">이메일답변</label>
+                    </td>
+                </tr>
+                <tr>
+                    <th>제목</th>
+                    <td>
+                        <input type="text">
+                    </td>
+                </tr>
+                <tr>
+                    <th>내용</th>
+                    <td>
+                        <input type="text">
+                    </td>
+                </tr>
+            </table>
+            <a href="#" class="not">문의하기</a>
+        </div>
+    </section>
+    <footer>
+        <div>
+            <div class="footer1">
+                <p><span>사업자정보확인</span><span>인재채용</span><span>사업장 소개</span></p>
+                <p>롯데푸드(주) 파스퇴르 서울특별시 영등포구 양평로 19길 19 <br>
+                    통신판매업신고 제 2011-서울영등포-1280호 사업자등록번호 107-81-11210</p>
+                <p><span>제품문의 및 상담 <b>1577-6330</b></span><span>분유문의 및 육아상담 <b>1588-6330</b></span></p>
+            </div>
+            <div class="footer2">
+                <select name="familysite" id="familysite">
+                    <option value="Familt Site">Familt Site</option>
+                    <option value="롯데푸드">롯데푸드</option>
+                    <option value="파스퇴르몰">파스퇴르몰</option>
+                    <option value="파스퇴르아이">파스퇴르아이</option>
+                    <option value="파스퇴르아이생각">파스퇴르아이생각</option>
+                </select>
+            </div>
+            <div class="footer3">
+                <img src="./img/logo_f.png" alt="파스퇴르"><span>&copy; lottefoods co.,ltd.  all rights reserved.</span>
+            </div>
+            <div class="footer4">
+                <ul>
+                    <li><img src="./img/facebook.jpg" alt="페이스북"></li>
+                    <li><img src="./img/twitter.jpg" alt="트위터"></li>
+                    <li><img src="./img/instagram.jpg" alt="인스타그램"></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한국체육진흥회</title>
+    <link rel="stylesheet" href="./css/fontawesome/css/all.css">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/kapa_sub.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script type="text/javascript">
+    $(function(){
+        $(window).scroll(function(){
+            if( $(this).scrollTop() > 200){
+                $(".top").fadeIn();
+            }
+            else {
+                $(".top").fadeOut();
+            }
+        });
+        $(".top").click(function(){
+            $("html, body").animate({scrollTop:0},400);
+            return false;
+        });
+
+
+        $(".header_bars").click(function(){
+            $(".m_gnb").css("right","0")
+        });
+        $(".header_close").click(function(){
+            $(".m_gnb").css("right","-50%")
+            $('.m_main_menu li ul').slideUp();
+        });
+
+
+
+        $('.m_main_menu > li > a').click(function(){
+            if ($(this).attr('class') != 'active'){
+            $('.m_main_menu li ul').slideUp();
+            $(this).next().slideToggle();
+            $('.m_main_menu li a').removeClass('active');
+            $(this).addClass('active');
+        }else {
+            $(this).next().slideToggle();
+        }
+    });
+    });
+
+
+
+    $(window).scroll(function(){
+        if($(this).scrollTop()>=400 && $(this).scrollTop()<1000){
+            $(".sub_bg1").addClass("bg_move1");
+        }else{
+            $(".sub_bg1").removeClass("bg_move1");
+        }
+
+        if($(this).scrollTop()>=1100 && $(this).scrollTop()<1600){
+            $(".sub_bg2").addClass("bg_move2");
+        }else{
+            $(".sub_bg2").removeClass("bg_move2");
+        }
+
+    });
+
+    </script>
+</head>
+
+<body>
+    <header>
+        <div id="top_nav" class="header_con">
+            <h1><a href="./index.html">logo</a></h1>
+            <nav class="gnb">
+                <ul class="main_menu">
+                    <li><a href="#">협회소개</a>
+                        <ul class="sub_menu">
+                            <li><a href="#">인사말</a></li>
+                            <li><a href="#">소개</a></li>
+                            <li><a href="#">CI/캐릭터</a></li>
+                            <li><a href="#">국제기구가입현황</a></li>
+                            <li><a href="#">사무국</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">대회정보</a>
+                        <ul class="sub_menu">
+                            <li><a href="#">진행중인대회</a></li>
+                            <li><a href="#">지난대회</a></li>
+                            <li><a href="#">참가신청</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">지도자교육</a>
+                        <ul class="sub_menu">
+                            <li><a href="#">걷기지도자</a></li>
+                            <li><a href="#">노르딕워킹지도자</a></li>
+                            <li><a href="#">댄스스포츠지도자</a></li>
+                            <li><a href="#">골프지도자</a></li>
+                            <li><a href="#">댄스스포츠지도자</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">운동정보</a>
+                        <ul class="sub_menu">
+                            <li><a href="#">트래킹이란</a></li>
+                            <li><a href="#">걷기건강법</a></li>
+                            <li><a href="#">걷기스트레칭</a></li>
+                            <li><a href="#">추천걷기코스</a></li>
+                            <li><a href="#">걷기자료실</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">알림마당</a>
+                        <ul class="sub_menu">
+                            <li><a href="#">공지사항</a></li>
+                            <li><a href="#">협회소식</a></li>
+                            <li><a href="#">활동앨범</a></li>
+                            <li><a href="#">자유게시판</a></li>
+                            <li><a href="#">문의하기</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <nav class="log">
+                <a href="#"><i class="fas fa-user"></i> 로그인</a>
+                <a href="#"><i class="fas fa-sign-in-alt"></i> 회원가입</a>
+            </nav>
+            <div class="header_bars"><i class="fas fa-bars"></i></div>
+        </div>
+
+
+        <nav class="m_gnb">
+            <div class="header_close"><i class="fas fa-times"></i></div>
+            <div class="m_illust"><img src="./img/m_menu_illust.png" alt=""></div>
+
+            <ul class="m_main_menu">
+                <li><a href="#">협회소개</a>
+                    <ul class="m_sub_menu">
+                        <li><a href="#">인사말</a></li>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">CI/캐릭터</a></li>
+                        <li><a href="#">국제기구가입현황</a></li>
+                        <li><a href="#">사무국</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">대회정보</a>
+                    <ul class="m_sub_menu">
+                        <li><a href="#">진행중인대회</a></li>
+                        <li><a href="#">지난대회</a></li>
+                        <li><a href="#">참가신청</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">지도자교육</a>
+                    <ul class="m_sub_menu">
+                        <li><a href="#">걷기지도자</a></li>
+                        <li><a href="#">노르딕워킹지도자</a></li>
+                        <li><a href="#">댄스스포츠지도자</a></li>
+                        <li><a href="#">골프지도자</a></li>
+                        <li><a href="#">댄스스포츠지도자</a></li>
+                    </ul>
+                </li>
+                <li ><a href="#">운동정보</a>
+                    <ul class="m_sub_menu">
+                        <li><a href="#">트래킹이란</a></li>
+                        <li><a href="#">걷기건강법</a></li>
+                        <li><a href="#">걷기스트레칭</a></li>
+                        <li><a href="#">추천걷기코스</a></li>
+                        <li><a href="#">걷기자료실</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">알림마당</a>
+                    <ul class="m_sub_menu">
+                        <li><a href="#">공지사항</a></li>
+                        <li><a href="#">협회소식</a></li>
+                        <li><a href="#">활동앨범</a></li>
+                        <li><a href="#">자유게시판</a></li>
+                        <li><a href="#">문의하기</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <nav class="m_log">
+                <a href="#">로그인</a>
+                <a href="#">회원가입</a>
+            </nav>
+
+    
+        </nav>
+
+
+
+    </header>
+    <section class="sub_top">
+        <div>
+            <div class="page_name">대회정보</div>
+            <div>
+                <p>KOREA ATHLETIC PROMOTION ASSOCIATION</p>
+                <p>맑고 밝은 건강한 사회를 만드는 한국체육진흥회</p>
+            </div>
+        </div>
+    </section>
+    <section class=" sub_title">
+        <p><i class="fas fa-home"></i> &nbsp;&gt;&nbsp; 대회정보 &nbsp;&gt;&nbsp; 진행중인대회 &nbsp;&gt;&nbsp; <b>제11회
+                한국걷기왕선발대회</b></p>
+        <ul>
+            <li class="on"><a href="#">진행중인대회</a></li>
+            <li><a href="#">지난대회</a></li>
+            <li><a href="#">참가신청</a></li>
+        </ul>
+        <div class="text">
+            제11회 한국걷기왕선발대회
+        </div>
+        <div class="bar"></div>
+    </section>
+    <section class="sub_con1">
+        <div class="sub1_bg">
+            <img class="sub_bg1" src="./img/sub_bg1.png" alt="서브1백그라운드">
+        </div>
+        <div>
+            <div class="poster">
+                <img src="./img/section1_03.jpg" alt="제11회 한국걷기왕선발대회">
+            </div>
+            <div class="poster_text">
+                <p>2020년도 기본사항</p>
+                <p>
+                    1. 참가대상자는 본회 회원과 본회가 주최하는 대회에 참가한 자로 한다.<br>
+                    2. 걷기왕(BEST WALKER) 시상은 사단법인 한국체육진흥회 회장상으로 한다.<br>
+                    3. 본회가 주최(주관), 후원하는 걷기행사와 인증하는 대회, 인증코스만 기록으로 인정한다.<br>
+                    4. 금년 기록은 11월 30일까지 한다.<br>
+                    5. 선발방법은 상대평가제가 아닌 절대평가제로 한다.( 참가등록안내 참조)<br>
+                </p>
+
+
+                <p>걷기운동을 생활스포츠로 정착시키기 위하여 참가자들에 대한 지원과 데이터 관리를 본인스스로 지속적으로
+                    함으로써 목표달성의 성취감을 느끼고, 운동을 지속적으로 유지할 수 있도록 유도
+
+                    걷기대회를 통하여 걷기누적거리 및 참가횟수에 따라 보상함으로써 걷기운동의 동기유발과 활성화를 촉진하여
+                    국민 심신건강 증진에 기여
+
+                    걷기대회를 통하여 저탄소 녹색성장 운동에 기여하고자 하는데 그 목적
+                </p>
+            </div>
+        </div>
+    </section>
+    <div class="sub2_bg">
+        <img class="sub_bg2" src="./img/sub_bg2.png" alt="서브2백그라운드">
+    </div>
+    <section class="sub_con2">
+        <div>
+            <div class="sub_con2_1">
+                <p><span>일 시</span> <span>2020.01.01~11.30</span></p>
+                <p><span>장 소</span> <span>전국 일원</span></p>
+                <p><span>참가대상</span> <span>한국 국적을 가진사람으로서 연령, 성별에 관계없이 참가 가능</span></p>
+                <p><span>주 최</span> <span>사단법인 한국체육진흥회</span></p>
+                <p><span>주 관</span> <span>한국걷기연맹</span></p>
+                <p><span>협 찬</span> <span>프로스펙스</span></p>
+            </div>
+            <div class="sub_con2_2">
+                <p>
+                    <b>신청기간</b> 2020년도 행사기간내<br>
+                    <b>승인기간</b> 11월 30일까지<br>
+                    <span>[걷기기록 패스포드] 걷기행사 참여후 수령, 재발급 3,000원</span><br>
+                </p>
+                <div class="pc">
+                    <p>
+                        <span>인터넷 접수</span><span>www.walking.or.kr</span>
+                        <button><i class="fas fa-arrow-right"></i></button>
+                    </p>
+                </div>
+            </div>
+            <div class="sub_con2_3">
+                <p></p>
+                <div>
+                    <p>
+                        (사)한국체육진흥회 <br class="media900">[한국걷기연맹, 한국시민스포츠연맹]<br>
+                        서울시 중구 마른내로 155 <br class="media900">금호트윈오피스텔 2동 702호<br>
+                    </p>
+                    <p>
+                        <span><b>Tel</b> 02.2272.2077, 2274.7077 <br class="media900"><b>Fax</b> 02.2272.2078</span><br>
+                        <b>홈페이지</b> : www.walking.or.kr <br class="media900"><b>E-mail</b> : kapa7077@korea.com
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="sub_con3">
+        <div class="award">
+            <div>
+                <h2>표창품</h2>
+                <div class="award_illust">
+                    <img src="./img/award_illust.png" alt="">
+                   </div>
+                <ul>
+                    <li><p>상장</p></li>
+                    <li><p>훈장</p></li>
+                    <li><p>와펜</p></li>
+                </ul>
+            </div>
+        </div>
+        <div class="history">
+            <ul>
+                <li><div><img src="./img/award_best.png" alt="best">
+                        <p><span>BE &nbsp; ST</span><span>WALKER</span></p>
+                    </div>
+                    <p>걷기왕</p><p>2,500km/130회</p></li>
+                <li><div><img src="./img/award_gold.png" alt="gold">
+                        <p><span>GO &nbsp; LD</span></p>
+                    </div>
+                    <p>1등상</p><p>2,000km/110회</p></li>
+                <li>
+                    <div><img src="./img/award_silver.png" alt="silver">
+                        <p><span>SIL &nbsp; VER</span></p>
+                    </div>
+                    <p>2등상</p><p>1,500km/90회</p></li>
+            </ul>
+        </div>
+
+    </section>
+
+
+
+
+    <footer>
+        <div>
+            <p class="f_logo">푸터로고</p>
+            <div class="copyright">
+                서울시 중구 마른내로 155 금호트윈오피스텔 2동 702호&nbsp;&nbsp;&nbsp;<br>
+                Tel : 02.2272.2077&nbsp;&nbsp;&nbsp;Fax : 02.2272.2078&nbsp;&nbsp;&nbsp;E-mail : kapa7077@korea.com<br>
+                사단법인 한국체육진흥회&nbsp;&nbsp;&nbsp;회장 : 선상규&nbsp;&nbsp;&nbsp;고유번호 : 108-82-31235<br>
+                COPYRIGHT 2006 KAPA ALL RIGHT RESERVED
+            </div>
+            <p class="f_last">본 회는 기획재정부 지정 기부금단체입니다</p>
+        </div>
+    </footer>
+    <div class="top"><i class="fas fa-caret-up"></i>TOP</div>
+
+</body>
+
+</html>

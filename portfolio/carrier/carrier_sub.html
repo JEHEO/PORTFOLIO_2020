@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>캐리어에어컨</title>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="./js/prefixfree.min.js" type="text/javascript"></script>
+    <script src="./js/carrier_sub.js"></script>
+    <link rel="stylesheet" href="./css/fontawesome/css/all.css">    
+    <link rel="stylesheet" href="./css/carrier_sub.css">
+</head>
+
+<body>
+    <header>
+    <div>
+        <a href="./index.html"><h1>로고</h1></a>
+        <nav class="gnb">
+            <ul>
+                <li><a href="./carrier_sub.html" class="on">에어컨</a>
+                    <ul class="side_menu">
+                        <li><a href="#"><img src="./img/menu1_1.png" alt="투인원"><span>Two+one</span></a></li>
+                        <li><a href="#"><img src="./img/menu1_2.png" alt="스탠드형"><span>스탠드형</span></a></li>
+                        <li><a href="#"><img src="./img/menu1_3.png" alt="벽걸이형"><span>벽걸이형</span></a></li>
+                        <li><a href="#"><img src="./img/menu1_4.png" alt="중대형"><span>중대형</span></a></li>
+                        <li><a href="#"><img src="./img/menu1_5.png" alt="멀티에어컨"><span>멀티에어컨</span></a></li>
+                        <li><a href="#"><img src="./img/menu1_6.png" alt="이동식/냉풍기"><span>이동식/냉풍기</span></a></li>
+                        <li><a href="./carrier_product.html"><img src="./img/menu1_7.png" alt="창문형"><span>창문형</span></a></li>
+                    </ul>
+                </li>
+                <li><a href="#">냉난방기</a>
+                    <ul class="side_menu">
+                        <li><a href="#"><img src="./img/menu2_1.png" alt="투인원"><span>인버터에어컨</span></a></li>
+                        <li><a href="#"><img src="./img/menu2_2.png" alt="스탠드형"><span>온풍기</span></a></li>
+                        <li><a href="#"><img src="./img/menu2_3.png" alt="벽걸이형"><span>히트쿨</span></a></li>
+                        <li><a href="#"><img src="./img/menu2_4.png" alt="중대형"><span>히트펌프</span></a></li>
+                        <li><a href="#"><img src="./img/menu2_5.png" alt="멀티에어컨"><span>가스식/오일식</span></a></li>
+                        <li><a href="#"><img src="./img/menu2_6.png" alt="이동식/냉풍기"><span>천장카세트형</span></a></li>
+                    </ul>
+                </li>
+                <li><a href="#">전문가전</a>
+                    <ul class="side_menu">
+                        <li><a href="#"><img src="./img/menu3_1.png" alt="공기청정기"><span>공기청정기</span></a></li>
+                        <li><a href="#"><img src="./img/menu3_2.png" alt="제습기"><span>제습기</span></a></li>
+                        <li><a href="#"><img src="./img/menu3_3.png" alt="냉장고"><span>냉장고</span></a></li>
+                        <li><a href="#"><img src="./img/menu3_4.png" alt="건조기"><span>건조기</span></a></li>
+                        <li><a href="#"><img src="./img/menu3_5.png" alt="와인셀러"><span>와인셀러</span></a></li>
+                        <li><a href="#"><img src="./img/menu3_6.png" alt="전자레인지"><span>전자레인지</span></a></li>
+                        <li><a href="#"><img src="./img/menu3_7.png" alt="무선청소기"><span>무선청소기</span></a></li>
+                        <li><a href="#"><img src="./img/menu3_8.png" alt="써큘레이터"><span>써큘레이터</span></a></li>
+                        <li><a href="#"><img src="./img/menu3_9.png" alt="세탁기"><span>세탁기</span></a></li>
+                    </ul>
+                </li>
+                <li><a href="#">시스템에어컨</a>
+                    <ul class="side_menu">
+                        <li><a href="#"><img src="./img/menu4_1.png" alt="대형시스템"><span>대형시스템<br>(SMMS-e)</span></a></li>
+                        <li><a href="#"><img src="./img/menu4_2.png" alt="대형시스템"><span>대형시스템<br>(V6멀티)</span></a></li>
+                        <li><a href="#"><img src="./img/menu4_3.png" alt="소형시스템"><span>소형시스템<br>(mini-SMMS)</span></a></li>
+                        <li><a href="#"><img src="./img/menu4_4.png" alt="소형시스템"><span>소형시스템<br>(V4+멀티)</span></a></li>
+                    </ul>
+                </li>
+                <li><a href="#">보일러</a>
+                    <ul class="side_menu">
+                        <li><a href="#"><img src="./img/menu5_1.png" alt="인버터 보일러 시스템"><span>인버터 보일러 <br>시스템</span></a></li>
+                        <li><a href="#"><img src="./img/menu5_2.png" alt="주택용 인버터 보일러"><span>주택용 <br>인버터 보일러</span></a></li>
+                    </ul>
+                </li>
+                <li id="customer"><a href="#">고객센터</a>
+                    <ul class="side_menu">
+                        <li>구입문의 <b>1588-8855</b></li>
+                        <li>서비스문의 <b>1588-8866</b></li>
+                        <li>렌탈문의 <b>1544-8820</b></li>
+                        <li><a href="#"><img src="./img/customer1.png" alt=""></a></li>
+                        <li><a href="#"><img src="./img/customer2.png" alt=""></a></li>
+                        <li><a href="#"><img src="./img/customer3.png" alt=""></a></li>
+                        <li><a href="#"><img src="./img/customer4.png" alt=""></a></li>
+                        <li><a href="#"><img src="./img/customer5.png" alt=""></a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="drop_bg"></div>
+        </nav>
+        <nav id="m_gnb">
+            <div class="close"><i class="fas fa-times"></i></div>
+            <div class="m_serch"><div><input type="text"><i class="fas fa-search"></i></div></div>
+        <ul>
+            <li><a href="#">에어컨</a>
+                <ul class="side_menu">
+                    <li><a href="#"><span>Two+one</span></a></li>
+                    <li><a href="#"><span>스탠드형</span></a></li>
+                    <li><a href="#"><span>벽걸이형</span></a></li>
+                    <li><a href="#"><span>중대형</span></a></li>
+                    <li><a href="#"><span>멀티에어컨</span></a></li>
+                    <li><a href="#"><span>이동식/냉풍기</span></a></li>
+                    <li><a href="./carrier_product.html"><span>창문형</span></a></li>
+                </ul>
+            </li>
+            <li><a href="#">냉난방기</a>
+                <ul class="side_menu">
+                    <li><a href="#"><span>인버터에어컨</span></a></li>
+                    <li><a href="#"><span>온풍기</span></a></li>
+                    <li><a href="#"><span>히트쿨</span></a></li>
+                    <li><a href="#"><span>히트펌프</span></a></li>
+                    <li><a href="#"><span>가스식/오일식</span></a></li>
+                    <li><a href="#"><span>천장카세트형</span></a></li>
+                </ul>
+            </li>
+            <li><a href="#">전문가전</a>
+                <ul class="side_menu">
+                    <li><a href="#"><span>공기청정기</span></a></li>
+                    <li><a href="#"><span>제습기</span></a></li>
+                    <li><a href="#"><span>냉장고</span></a></li>
+                    <li><a href="#"><span>건조기</span></a></li>
+                    <li><a href="#"><span>와인셀러</span></a></li>
+                    <li><a href="#"><span>전자레인지</span></a></li>
+                    <li><a href="#"><span>무선청소기</span></a></li>
+                    <li><a href="#"><span>써큘레이터</span></a></li>
+                    <li><a href="#"><span>세탁기</span></a></li>
+                </ul>
+            </li>
+            <li><a href="#">시스템에어컨</a>
+                <ul class="side_menu">
+                    <li><a href="#"><span>대형시스템(SMMS-e)</span></a></li>
+                    <li><a href="#"><span>대형시스템(V6멀티)</span></a></li>
+                    <li><a href="#"><span>소형시스템(mini-SMMS)</span></a></li>
+                    <li><a href="#"><span>소형시스템(V4+멀티)</span></a></li>
+                </ul>
+            </li>
+            <li><a href="#">보일러</a>
+                <ul class="side_menu">
+                    <li><a href="#"><span>인버터 보일러 시스템</span></a></li>
+                    <li><a href="#"><span>주택용 인버터 보일러</span></a></li>
+                </ul>
+            </li>
+        </ul>
+        <div class="m_customer">
+        <ul class="c_side_menu">
+            <li class="tel">구입문의 <br class="none700"><b>1588-8855</b></li>
+            <li class="tel">서비스문의 <br class="none700"><b>1588-8866</b></li>
+            <li class="tel">렌탈문의 <br class="none700"><b>1544-8820</b></li>
+            <li class="icon"><a href="#"><img src="./img/customer1.png" alt=""></a></li>
+            <li class="icon"><a href="#"><img src="./img/customer2.png" alt=""></a></li>
+            <li class="icon"><a href="#"><img src="./img/customer3.png" alt=""></a></li>
+            <li class="icon"><a href="#"><img src="./img/customer4.png" alt=""></a></li>
+            <li class="icon"><a href="#"><img src="./img/customer5.png" alt=""></a></li>
+        </ul>
+        </div>
+        </nav>
+        <i class="fas fa-search"></i>
+        <div class="serch"><div><input type="text"><i class="fas fa-search"></i></div>
+        <i id="s_close" class="fas fa-times"></i>
+        </div>
+        <div class="bars"><p></p><p></p><p></p></div>
+    </div>
+    </header>
+    <section class="section1">
+        <div>
+            <img src="./img/sub2_1.png" alt="Two+one">
+            <p>
+                <span>Two+one</span><br>
+                <span>두가지 에어컨을 하나로</span>
+            </p>
+            <button><a href="#">자세히보기</a></button>
+        </div>
+    </section>
+    <section class="section2">
+        <div>
+            <img src="./img/sub2_2.png" alt="스탠드형">
+            <p>
+                <span>스탠드형</span><br>
+                <span>사계절 누리는 프리미엄 에어케어</span>
+            </p>
+            <button><a href="#">자세히보기</a></button>
+        </div>
+    </section>
+    <section class="section3">
+        <div>
+            <img src="./img/sub2_3.png" alt="벽걸이형">
+            <p>
+                <span>벽걸이형</span><br>
+                <span>공간을 차지하지않고 더 넗게</span>
+            </p>
+            <button><a href="#">자세히보기</a></button>
+        </div>
+    </section>
+    <section class="section4">
+        <div>
+            <img src="./img/sub2_4.png" alt="중대형">
+            <p>
+                <span>중대형</span><br>
+                <span>넓은 공간을 하나의 에어컨으로</span>
+            </p>
+            <button><a href="#">자세히보기</a></button>
+        </div>
+    </section>
+    <section class="section5">
+        <div>
+            <img src="./img/sub2_5.png" alt="멀티에어컨">
+            <p>
+                <span>멀티에어컨</span><br>
+                <span>다양한 실내기 조합으로 실용적인 사용</span>
+            </p>
+            <button><a href="#">자세히보기</a></button>
+        </div>
+    </section>
+    <section class="section6">
+        <div>
+            <img src="./img/sub2_6.png" alt="이동식/냉풍기">
+            <p>
+                <span>이동식/냉풍기</span><br>
+                <span>원하는곳에 원하는만큼만</span>
+            </p>
+            <button><a href="#">자세히보기</a></button>
+        </div>
+    </section>
+    <section class="section7">
+        <div>
+            <img src="./img/sub2_7.png" alt="창문형">
+            <p>
+                <span>창문형</span><br>
+                <span>실외기 없이 간편하게</span>
+            </p>
+            <button><a href="./carrier_product.html">자세히보기</a></button>
+        </div>
+    </section>
+    <footer>
+        <div class="footer_top">
+        <div>
+            <ul>
+                <li><a href="#">개인정보 취급방침</a></li>
+                <li><a href="#">이메일주소 무단수집거부</a></li>
+                <li><a href="#">고객의소리</a></li>
+            </ul>
+            <div>
+                <ul>
+                    <li><a href="#"><img src="./img/sns1.png" alt=""></a></li>
+                    <li><a href="#"><img src="./img/sns2.png" alt=""></a></li>
+                    <li><a href="#"><img src="./img/sns3.png" alt=""></a></li>
+                    <li><a href="#"><img src="./img/sns4.png" alt=""></a></li>
+                </ul>
+                <select name="Family site" id="">
+                    <option value="Family site">Family site</option>
+                    <option value="오텍그룹">오텍그룹</option>
+                    <option value="오텍">오텍</option>
+                    <option value="캐리어냉장">캐리어냉장</option>
+                    <option value="토탈라인">토탈라인</option>
+                </select>
+            </div>
+        </div>
+        </div>
+        <div class="footer_bottom">
+            <div>
+                <p>
+                    <span>상호명 : 오텍캐리어(주) &nbsp; 대표: 강성희, 현병택, 송용민 &nbsp; 사업자등록번호: 410-81-08964</span>
+                    <span>[서울] 서울특별시 영등포구 국제금융로 10, Two IFC, 11층 Tel: 02-3441-8855</span>
+                    <span>[광주공장] 광주광역시 광산구 하남산단3번로 55 Tel: 062-958-0123</span>
+                    <span>통신판매업신고 : 2014-광주광산-0215(사업자정보확인), 구매안전서비스(스마트로)</span>
+                    <span>Copyright 2018@CLK Corporation. All Rights Reserved.</span>
+                </p>
+                <p>
+                    <span>제품구입문의 <br class="none700"><b>1588-8855</b></span><br>
+                    <span>서비스문의 <br class="none700"><b>1588-8866</b></span>
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

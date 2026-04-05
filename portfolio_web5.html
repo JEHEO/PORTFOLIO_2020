@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="./js/prefixfree.min.js" type="text/javascript"></script>
+    <script src="./js/index.js"></script>
+    <script src="./js/swiper.min.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.rawgit.com/moonspam/NanumSquare/master/nanumsquare.css">
+    <link rel="stylesheet" href="./css/portfolio_web5.css">
+    <link rel="stylesheet" href="./css/swiper.min.css">
+
+</head>
+<body>
+    <div class="bg">
+        <div class="bg_star">
+            <p></p><p></p><p></p><p></p><p></p>
+        </div>
+        <div class="bg_circle">
+            <p></p><p></p><p></p><p></p><p></p><p></p>
+        </div>
+        <div class="bg_meteor">
+            <p><img src="./img/meteor.png" alt="유성"></p>
+            <p><img src="./img/meteor.png" alt="유성"></p>
+            <p><img src="./img/meteor.png" alt="유성"></p>
+        </div>
+    </div>
+    <div class="content">
+        <section class="con_top">
+            <div class="cancel"><a href="./index.html#portfolio"><img src="./img/cancel.png" alt="취소"></a></div>
+            <h1 class="nanum">아뜰리에7 사이트 리뉴얼</h1>
+            <div class="white">
+            </div>
+            <div class="pc"><img src="./img/main-web5.png" alt="파스퇴르"></div>
+            <div class="summary">
+                <p class="text nanum">
+                    <span>Client</span><span>아뜰리에7</span>
+                    <span>Period</span><span>2020/09</span>
+                </p>
+                <p class="go_site nanum"><a href="./portfolio/atelier7/index.html" target="blank">사이트 바로가기</a></p>
+            </div>
+        </section>
+        <section class="con_bottom">
+            <div class="point nanum">
+                <h2>Renewal Point</h2>
+                <ul>
+                    <li>
+                        <div><img src="./img/point-1.png" alt="명확한 카테고리 구분"></div>
+                        <p>명확한 카테고리 구분</p>
+                    </li>
+                    <li>
+                        <div><img src="./img/point-2.png" alt="효율성 높은 레이아웃"></div>
+                        <p>효율성 높은 레이아웃</p>
+                    </li>
+                    <li>
+                        <div><img src="./img/point-5.png" alt="통일감있는 레이블링"></div>
+                        <p>통일감있는 레이블링</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="overview nanum">
+                <h2>Overview</h2>
+                <div class="overview_top">
+                    <p>
+                        <span>세련된 이미지로 사이트를 완성시키기 위해서</span>
+                        <span>컨텐츠를 최소화하고 감각적인 인덱스 페이지를 구현하였습니다.</span>
+                        <br>
+                        <span>각 서브페이지는 통일감을 느낄 수 있는 형태로 제작하고</span>
+                        <span>공간의 효율성을 높힌 레이아웃으로 디자인 하였습니다.</span>
+                    </p>
+                    <div>
+                        <div class="swiper-container">
+                            <div class="swiper-wrapper">
+                              <div class="swiper-slide" style="background-image:url(./img/service1.jpg)"></div>
+                              <div class="swiper-slide" style="background-image:url(./img/service2.jpg)"></div>
+                              <div class="swiper-slide" style="background-image:url(./img/service3.jpg)"></div>
+                              <div class="swiper-slide" style="background-image:url(./img/service4.jpg)"></div>
+                              <div class="swiper-slide" style="background-image:url(./img/service5.jpg)"></div>
+                            </div>
+                            <div class="swiper-button-prev swiper-button-white"></div>
+                            <div class="swiper-button-next swiper-button-white"></div>
+                          </div>
+            
+                          <script>
+                            var swiper = new Swiper('.swiper-container', {
+                              effect: 'coverflow',
+                              grabCursor: true,
+                              centeredSlides: true,
+                              slidesPerView: 2,
+                              coverflowEffect: {
+                                rotate: 50,
+                                stretch: 0,
+                                depth: 100,
+                                slideShadows : true,
+                              },
+                              navigation: {
+                                nextEl: '.swiper-button-next',
+                                prevEl: '.swiper-button-prev',
+                              },
+                              loop: true,
+                            });
+                          </script>    
+                    </div>
+                </div>
+            </div>
+            <div class="style nanum">
+                <h2>Style Guide</h2>
+                <div>
+                    <div class="font">
+                        <h3>Font</h3>
+                        <div>
+                            <p><span>제목</span><span class="Arita">아리따부리</span></p>
+                            <p><span>내용</span><span class="netmarble">넷마블체L</span></p>
+                        </div>
+                        <p>
+                            <span>세리프가 있는 서체를 사용하여 우아하게 표현하였고</span>
+                            <span>좁고 긴 서체를 본문에 사용하여 세련된 이미지로 마무리하였습니다.</span>
+                        </p>
+                    </div>
+                    <div class="color">
+                        <h3>Color</h3>
+                        <ul>
+                            <li>#888888</li>
+                            <li>#f06e00</li>
+                            <li>#444444</li>
+                        </ul>
+                        <p>
+                            <span>회색을 주조색으로 사용하여 고급스럽고 심플하게 디자인하고</span>
+                            <span>로고에서 사용된 주황색으로 포인트를 주었습니다.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="cancel"><a href="./index.html#portfolio"><img src="./img/cancel.png" alt="취소"></a></div>
+    </div>
+</body>
+</html>

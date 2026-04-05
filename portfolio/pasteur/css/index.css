@@ -1,0 +1,1182 @@
+@font-face {
+    font-family: 'LotteMartHappy';
+    font-style: normal;
+    font-weight: 400;
+    src: url('//cdn.jsdelivr.net/korean-webfonts/1/corps/lottemart/LotteMartHappy/LotteMartHappyMedium.woff2') format('woff2'), url('//cdn.jsdelivr.net/korean-webfonts/1/corps/lottemart/LotteMartHappy/LotteMartHappyMedium.woff') format('woff');
+  }
+
+            
+              
+
+
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: 'NanumSquare', sans-serif;
+    color: #444;
+}   
+ul, li {list-style: none;}
+a {text-decoration: none;}
+body {height: 100vh;}
+
+
+
+
+header {
+    width: 100%;
+    position: fixed;
+    background-color: white;
+    z-index: 1000;
+}
+.header_top {
+    width: 95%; max-width: 1200px; margin: auto; height: 80px;
+    position: relative;
+}
+.header_top>.family_site {
+    width: 180px; height: 100%;
+    position: absolute; left: 0;
+    display: flex; align-items: center;
+    justify-content: space-between;
+}
+.header_top>.family_site li a img {
+    height: 18px;
+}
+
+
+.header_top>h1 {
+    position: absolute; top: 55%; left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+}
+.header_top>h1 a img {
+    height: 45px;
+}
+
+
+.header_top>aside {
+    width: 120px; height: 100%;
+    position: absolute; right: 0;
+    display: flex; justify-content: space-between;
+    align-items: center;
+}
+.header_top>aside p {
+    font-size: 0.8em;
+    font-weight: bold;
+}
+.header_top>aside #lang {
+    width: 55px; height: 22px; padding: 0 2px;
+    border-radius: 20px; border: 2px solid #888;
+    font-weight: bold; font-size: 0.8em;
+    outline: none;
+}
+
+
+.header_top>.hamburger {
+    cursor: pointer;
+    position: absolute; right: 0; top: 50%;
+    transform: translateY(-50%);
+    display: none;
+    z-index: 1000;
+  }  
+.header_top>.hamburger .line {
+    width: 30px;
+    height: 5px;
+    background-color: #888;
+    display: block;
+    margin: 4px auto;
+    transition: all 0.3s ease-in-out;
+    border-radius: 2.5px;
+  }
+.header_top>.hamburger.on .line:nth-child(2) {
+    width: 0;
+  }
+.header_top>.hamburger.on .line:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+  }
+.header_top>.hamburger.on .line:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+
+@media (max-width:700px) {
+    .header_top {
+        height: 50px;
+    }
+    .header_top>.family_site {
+        display: none;
+    }
+    .header_top>h1 {
+        left: 0;
+        transform: translateY(-50%);
+    }
+    .header_top>h1 a img {
+        height: 25px;
+    }
+    .header_top>aside {
+        display: none;
+    }
+    .header_top>.hamburger {
+        display: block;
+      }
+}
+
+
+
+
+
+
+
+
+  
+
+
+.header_bottom {
+    width: 100%; height: 40px;
+    border-top: 1px solid #dadada;
+    border-bottom: 1px solid #dadada;
+}
+.header_bottom>.gnb {
+    width: 95%; max-width: 700px; margin: auto; height: 100%;
+    display: flex; justify-content: center;
+}
+.header_bottom>.gnb>li {
+    width: 25%; height: 100%;
+    text-align: center;
+    position: relative;
+}
+.header_bottom>.gnb>li::after {
+    content: "";
+    width: 0; height: 4px;
+    display: block; background-color: rgb(255, 200, 0);
+    position: absolute; bottom: 0; left: 50%;
+    transform: translate(-50%);
+    transition: .2s;
+}
+.header_bottom>.gnb>li:hover::after,
+.header_bottom>.gnb>li.on::after {
+    width: 50%; 
+}
+.header_bottom>.gnb>li>a {
+    font-family: 'LotteMartHappy';
+    display: block; width: 100%; height: 100%;
+    line-height: 40px;
+}
+.header_bottom>.gnb>li .side_menu {
+    display: none; 
+    overflow: hidden;
+    width: 100%;
+    background-color: white;
+    border: 1px solid #dadada;
+}
+.header_bottom>.gnb>li .side_menu li:nth-child(1) {
+    height: 45px;
+}
+.header_bottom>.gnb>li .side_menu li:last-child {
+    height: 45px;
+}
+.header_bottom>.gnb>li .side_menu li:nth-child(1) a {
+    line-height: 60px;
+}
+.header_bottom>.gnb>li .side_menu li {
+    width: 100%; height: 30px;
+    /* background-color: rgba(255, 200, 0,0.1); */
+}
+.header_bottom>.gnb>li .side_menu li a {
+    display: block; width: 100%; height: 100%;
+    font-size: 0.8em; line-height: 30px;
+    transition: .2s;
+}
+.header_bottom>.gnb>li .side_menu li a:hover {
+    font-weight: bold; color: rgb(255, 200, 0);
+}
+.m_aside {
+    width: 100%; height: 70px; background-color: rgb(255, 200, 0);
+    position: absolute; bottom: 0;
+    display: flex; justify-content: center; align-items: center;
+    padding-bottom: 5px;
+    display: none;
+}
+.m_aside p {
+    margin: 0 10px; width: 40%; height: 40px; 
+    background-color: white;
+    border-radius: 25px; position: relative;
+}
+.m_aside p img {
+    position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    height: 20px;
+}
+
+
+
+@media (min-width:701px) {
+    .header_bottom>.gnb {
+        width: 95%; max-width: 700px; margin: auto; height: 100%;
+        display: flex !important; justify-content: center;
+    }
+    .header_bottom>.gnb>li .side_menu {
+        display:none !important;
+    }
+    .header_bottom>.gnb>li:hover .side_menu {
+        display:block !important;
+    }
+}
+@media (max-width:700px) {
+    .header_bottom {
+        position: fixed; top: 0; right: -100%;
+        width: 100%; height: 100vh;
+        border: none; background-color: white;
+        transition: .5s;
+    }
+    .header_bottom>.gnb {
+        position: absolute; top: 50px;
+        width: 100%; max-width: unset; height: unset;
+        display: flex; flex-wrap: wrap; 
+    }
+    .header_bottom>.gnb>li {
+        width: 100%;
+        border-bottom: 1px solid #dadada;
+    }
+    .header_bottom>.gnb>li:first-child {
+        border-top: 1px solid #dadada;
+    }
+    .header_bottom>.gnb>li::after {
+        display: none; 
+    }
+    .header_bottom>.gnb>li .side_menu {
+        background-color: rgba(255, 200, 0,0.1);
+        border: none;
+    }
+    .m_aside {
+        display: flex;
+    }    
+}
+
+
+
+
+
+
+.main {
+    width: 100%; height: 100%;
+    background-image: url(../img/main_bg.png);
+    background-size: cover;
+    background-position: center;
+    display: flex; justify-content: center; align-items: flex-end;
+    overflow: hidden;
+}
+.main>div {
+    width: 95%; max-width: 1200px; height: calc(100% - 110px);
+    display: flex; justify-content: center; align-items: flex-end;
+    position: relative;
+    z-index: 10;
+}
+.main>div>.slogan {
+    width: 100%; height: 70%;
+    position: relative;
+}
+.main>div>.slogan>div {
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+    height: 50%; width: 100%;
+    flex-shrink: 0;
+    position: relative;
+}
+.main>div>.slogan>div p {
+    color: white;
+    position: absolute; font-size: 2.2em;
+}
+.main>div>.slogan>div p:nth-child(1) {
+    left: 50%; top: 0;
+    transform: translate(-50%);
+}
+.main>div>.slogan>div p:nth-child(2) {
+    left: 50%; top: 50px;
+    transform: translate(-50%);
+}
+.main>div>.slogan>div p:nth-child(3) {
+    height: 75px;
+    left: 50%; top: 120px;
+    transform: translate(-50%);
+}
+.main>div>.slogan>div p:nth-child(3) img {
+    height: 100%;
+}
+.main>div>.slogan>p {
+    width: 90px; height: 90px;
+    background-color: rgba(15, 137, 202, 0.6);
+    border-radius: 70% 55% 68% 45% / 75% 38% 80% 55%;
+    display: flex; flex-direction: column; 
+    justify-content: center; align-items: center;
+    flex-shrink: 0; cursor: pointer;
+    text-align: center; margin-top: 30px;
+    position: absolute; 
+    left: 50%; bottom: 10%;
+    transform: translate(-50%);
+}
+.main>div>.slogan>p span {
+    display: block;
+    font-size: 0.8em;
+    margin-bottom: 10px;
+    color: white;
+}
+.main>div>.slogan>p img {
+    width: 33px; 
+}
+.main>div>.slogan>div::after {
+    content: "";
+    display: block; position: absolute;
+    bottom: 0; left: 0;
+    width: 0; height: 1px;
+    border-bottom: 1px solid white;
+}
+
+
+
+
+
+
+.main>div>.slogan {
+    animation: slogan 1s 1.5s forwards;
+}
+.main>div>.slogan>div p:nth-child(1) {
+    animation: slogan1 1s 1.5s forwards;
+}
+.main>div>.slogan>div p:nth-child(2) {
+    animation: slogan2 1s 1.5s forwards;
+}
+.main>div>.slogan>div p:nth-child(3) {
+    animation: slogan3 1s 1.5s forwards;
+}
+.main>div>.slogan>p {
+    animation: slogan_btn 1s 1.5s forwards;
+}
+.main>div>.slogan>div {
+    animation: slogan_text 1s 1.5s forwards;
+}
+.main>div>.slogan>div::after {
+    animation: slogan_bar 1s 2s forwards;
+}
+
+
+@keyframes slogan {
+    0% {height: 70%;}
+    100% {height: 85%; padding: 15px 0;}
+}
+@keyframes slogan_text {
+    0% {height: 50%;}
+    100% {height: 40px;}
+}
+@keyframes slogan1 {
+    0% {font-size: 2.2em;}
+    100% {
+        font-size: 0.8em; left: 150px;
+        transform: unset;
+    }
+}
+@keyframes slogan2 {
+    0% {font-size: 2.2em;}
+    100% {
+        font-size: 0.8em; left: 150px; top: 15px;
+        transform: unset;
+    }
+}
+@keyframes slogan3 {
+    0% {height: 75px;}
+    100% {
+        height: 30px;
+        left: 0px; top: 0px;
+        transform: unset;
+    }
+}
+@keyframes slogan_btn {
+    0% {left: 50%; transform: translate(-50%);}
+    100% {
+        left: 0px;
+        transform: unset;
+    }
+}
+@keyframes slogan_bar {
+    0% {width: 0;}
+    100% {width: 80%;}
+}
+
+
+
+
+
+
+
+.main>div>.con_left,
+.main>div>.con_right {
+    animation: con 1s 2s forwards;
+}
+@keyframes con {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+}
+
+
+.main>div>.con_left {
+    width: 50%; height: 35%;
+    position: absolute; left: 0; top: 50%;
+    transform: translateY(-50%);
+    /* border: 1px solid red; */
+    display: flex; flex-direction: column;
+    justify-content: space-between;
+    opacity: 0;
+}
+.main>div>.con_left .con_text {
+    width: 100%; height: 90%;
+    position: relative;
+}
+.main>div>.con_left .con_text li {
+    width: 100%; height: 100%;
+    position: absolute; top: 0; left: 0;
+    /* visibility: hidden; */
+    opacity: 0;
+}
+.main>div>.con_left .con_text li:nth-child(1) {
+    /* visibility: visible; */
+    opacity: 1;
+}
+.main>div>.con_left .con_text li h2 {
+    color: white;
+    font-size: 3.5em;
+    font-family: 'LotteMartHappy';
+    margin-bottom: 20px;
+}
+.main>div>.con_left .con_text li p {
+    color: white;
+    font-size: 1.2em; letter-spacing: -1px;
+    line-height: 1.7;
+}
+.main>div>.con_left .con_btn {
+    display: flex; 
+    position: relative;
+    width: 60%; height: 5px;
+}
+.main>div>.con_left .con_btn li {
+    position: absolute;
+    width: 30%; height: 100%; top:0;
+    background-color: white;
+    transition:1s;
+}
+.main>div>.con_left .con_btn .con_btn1.on {
+    background-color: rgba(15, 137, 202, 0.6);
+}
+.main>div>.con_left .con_btn .con_btn2.on {
+    background-color: rgba(228, 27, 40, 0.6);
+}
+.main>div>.con_left .con_btn .con_btn3.on {
+    background-color: rgba(0, 165, 82, 0.6);
+}
+.main>div>.con_left .con_btn .con_btn1{
+    left: 0;
+}
+.main>div>.con_left .con_btn .con_btn2{
+    left: 50%; transform: translateX(-50%);
+}
+.main>div>.con_left .con_btn .con_btn3{
+    right: 0;
+}
+
+
+@media (max-width:1000px) {
+    .main>div>.slogan {
+        transform: scale(0.8);
+    }
+    .main>div>.con_left {
+        /* border: 1px solid red;  */
+        left: -10%; top: 30%; height: 25%; width: 100%;
+        transform: translateY(-50%) scale(0.8);
+    }
+    
+    @keyframes slogan {
+        0%, 100% {height: 70%; padding: 0; left: -10%; top: -30%;}
+    }
+    @keyframes slogan_text {
+        0%, 100% {height: 40px;}
+    }
+    @keyframes slogan1 {
+        0%, 100% {
+            font-size: 0.8em; left: 150px;
+            transform: unset;
+        }
+    }
+    @keyframes slogan2 {
+        0%, 100% {
+            font-size: 0.8em; left: 150px; top: 15px;
+            transform: unset;
+        }
+    }
+    @keyframes slogan3 {
+        0%, 100% {
+            height: 30px;
+            left: 0px; top: 0px;
+            transform: unset;
+        }
+    }
+    @keyframes slogan_btn {
+        0%, 100% {
+            left: 0px;
+            transform: unset;
+        }
+    }
+    @keyframes slogan_bar {
+        0%, 100% {width: 100%;}
+    }
+    .main>div>.slogan {
+        animation: slogan 1s 0s forwards;
+    }
+    .main>div>.slogan>div p:nth-child(1) {
+        animation: slogan1 1s 0s forwards;
+    }
+    .main>div>.slogan>div p:nth-child(2) {
+        animation: slogan2 1s 0s forwards;
+    }
+    .main>div>.slogan>div p:nth-child(3) {
+        animation: slogan3 1s 0s forwards;
+    }
+    .main>div>.slogan>p {
+        animation: slogan_btn 1s 0s forwards;
+    }
+    .main>div>.slogan>div {
+        animation: slogan_text 1s 0s forwards;
+    }
+    .main>div>.slogan>div::after {
+        animation: slogan_bar 1s 0s forwards;
+    } 
+    .main>div>.con_left,
+    .main>div>.con_right {
+        animation: con 1s 0s forwards;
+    }
+        
+    
+}
+
+
+
+
+
+
+
+.main>div>.con_right {
+    width: 550px; height: 100%;
+    position: absolute; right: 0; top: 50%;
+    transform: translateY(-50%);
+    opacity: 0;
+    display: flex; justify-content: center; align-items: center;
+}
+.main>div>.con_right .con_img {
+    width: 500px; height: 500px;
+    position: relative;   
+}
+.main>div>.con_right .con_img li {
+    position: absolute; top: 0; left: 0;
+    width: 100%; height: 100%;
+    opacity: 0;
+}
+.main>div>.con_right .con_img li img {
+    position: absolute; right: 0; bottom: 0;
+    height: 100%;
+}
+.main>div>.con_right .con_img li.on {
+    opacity: 1;
+}
+
+
+@media (max-width:1000px) {
+    .main>div>.con_right {
+        right: 0; top: 65%;
+    }    
+    .main>div>.con_right .con_img {
+        width: 400px; height: 400px;
+        position: relative;   
+    }
+}
+@media (max-width:700px) {
+    .main>div>.con_right {
+        right: -15%; top: 70%;
+    }    
+}
+
+
+
+
+
+
+input {
+    display: none;
+}
+.product {
+    width: 100%; height: 100%;
+    background-color: rgba(0, 173, 82, 0.6);
+    background-color: rgba(15, 137, 202, 0.6);
+    position: relative;
+    overflow: hidden;
+}
+.product>div {
+    width: 90%; max-width: 1200px; height: 20%;
+    position: absolute; top: 120px; left: 50%;
+    transform: translate(-50%);
+    z-index: 10;
+    /* border: 5px solid red; */
+    display: flex; align-items: center; justify-content: center;
+}
+.product>div>label {
+    width: 100px; height: 100px;
+    margin: 0 30px;
+    border-radius: 50%;
+    background-color: white;
+    text-align: center; line-height: 100px;
+    font-family: 'LotteMartHappy';
+    color: #888;
+    cursor: pointer;
+    transition: .1s;
+    display: block;
+    flex-shrink: 0;
+}
+input:checked+label {
+    background-color: rgb(255, 200, 0);
+    color: white;
+    transform: scale(1.07);
+}
+
+
+@media (max-width:1000px) {
+    .product>div>label {
+        transform: scale(0.8);
+        margin: 0 0px;
+    }    
+}
+
+
+
+
+
+.product>div>.con {
+    width: 110%; height: calc(400% - 150px);
+    display: flex; align-items: flex-end;
+    position: absolute; top: 100%; left: -5%;
+    /* border: 1px solid blue; */
+    /* visibility: hidden; */
+    opacity: 0;
+    transition: 1s;
+}
+#btn1:checked ~ .product_1 {
+    opacity: 1;
+}
+#btn2:checked ~ .product_2 {
+    opacity: 1;
+}
+#btn3:checked ~ .product_3 {
+    opacity: 1;
+}
+#btn4:checked ~ .product_4 {
+    opacity: 1;
+}
+#btn5:checked ~ .product_5 {
+    opacity: 1;
+}
+.product>div>.con>div:nth-child(1) {
+    width: 100%;
+    position: absolute; top: 0; left: 50%;
+    transform: translate(-50%);
+    text-align: center; 
+    color: rgba(255, 255, 255, 0.2);
+    font-size: 10em;
+    font-family: 'LotteMartHappy';
+}
+
+
+.product>div>.con>div:nth-child(2) {
+    width: 30%; height: 50%;
+}
+.product>div>.con>div:nth-child(2) p:nth-child(1) {
+    font-size: 3.5em; 
+    font-family: 'LotteMartHappy';
+    margin-bottom: 30px; height: 90px;
+    color: white; position: relative;
+}
+.product>div>.con>div:nth-child(2) p:nth-child(1)::before {
+    width: 70px; height: 70px; border-radius: 50%;
+    content: ""; display: block;
+    position: absolute; top: -20px; left: -20px;
+    background-color: rgba(15, 137, 202, 1);
+    z-index: -1;
+}
+.product>div>.con>div:nth-child(2) p:nth-child(1)::after {
+    width: 100%;
+    content: ""; display: block;
+    border-bottom: 1px solid white;
+    position: absolute; bottom: 0; left: 0;
+    z-index: -1;
+}
+.product>div>.con>div:nth-child(2) p:nth-child(2) {
+    font-size: 1.2em;
+    color: white;
+    line-height: 1.7;
+}
+
+
+.product>div>.con>div:nth-child(3) {
+    height: 100%;
+    position: absolute; left: 50%;
+    transform: translate(-50%) rotate(20deg);
+    animation: product 4s infinite ease-in-out;
+    /* border: 1px solid red; */
+}
+.product>div>.con>div:nth-child(3) img {
+    height: 80%;
+}
+
+
+.product>div>.product_btn {
+    width: 20%; height: calc(230% - 150px);
+    /* border: 1px solid red; */
+    position: absolute; top: 270%;right: 0;
+}
+.product>div>.product_btn>div {
+    width: 125px; height: 21px;
+    /* border: 1px solid red; */
+    position: relative;
+    margin: 30px auto;
+}
+.product>div>.product_btn>div>a>p:nth-child(1) {
+    color: white; font-size: 1.1em;
+    font-weight: bold; width: 100px;
+    text-align: center; position: relative;
+}
+.product>div>.product_btn>div>a>p:nth-child(1)::before {
+    content: ""; display: block;
+    position: absolute; bottom: 0; left: 0;
+    width: 100%; height: 8px; background-color: rgb(255, 200, 0);
+    z-index: -1;
+}
+.product>div>.product_btn>div>a>p:nth-child(2) {
+    width: 14px; height: 3.5px; border-radius: 2px;
+    background-color: rgb(255, 200, 0);
+    position: absolute; right: 0; top: 50%; transform: translateY(-50%);
+    transition: .2s;
+}
+.product>div>.product_btn>div>a>p:nth-child(3) {
+    width: 14px; height: 3.5px; border-radius: 2px;
+    background-color: rgb(255, 200, 0);
+    position: absolute; right: 0; top: 50%; transform: translateY(-50%) rotate(90deg);
+    transition: .2s;
+}
+.product>div>.product_btn>div:hover a>p:nth-child(2) {
+    right: 0; top: 65%; transform: rotate(-40deg);
+}
+.product>div>.product_btn>div:hover a>p:nth-child(3) {
+    right: 0; top: 25%; transform: rotate(40deg);
+}
+
+
+@keyframes product {
+    0% {bottom: -15%;}
+    50% {bottom: -20%;}
+    100% {bottom: -15%;}
+}
+
+
+@media (max-width:1000px) {
+    .product>div>.con>div:nth-child(2) {
+        width: 50%; height: 80%;
+        margin-left: 10px;
+    }
+    .product>div>.con>div:nth-child(2) p:nth-child(1) {
+        font-size: 3em; 
+        margin-bottom: 15px; height: 60px;
+    }
+    .product>div>.con>div:nth-child(2) p:nth-child(2) {
+        font-size: 0.8em;
+        line-height: 1.7;
+    }   
+
+    .product>div>.product_btn {
+        width: 20%; height: calc(350% - 150px);
+        /* border: 1px solid red; */
+        position: absolute; top: 150%;right: 0;
+        transform: scale(0.8);
+    }
+}
+@media (max-width:700px) {
+    .product>div {
+        top: 80px;
+    }
+    
+}
+
+
+
+
+
+
+.notice {
+    width: 100%; height: 100%;
+    position: relative;
+    overflow: hidden;
+    background-color: white;
+    display: flex; align-items: flex-end; justify-content: center;
+}
+.notice>div {
+    width: 4400px; height: calc(100% - 120px);
+    display: flex; align-items: center; 
+    justify-content: center;
+    position: absolute;
+    z-index: 10;
+}
+.notice>div .bannerFrame {
+    position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%; height: 500px;
+    display: flex; justify-content: center;
+}
+.notice>div .bannerFrame li {
+    width: calc(100% / 5); height: 100%;
+}
+.notice>div .bannerFrame li a {
+    width: 100%; height: 100%;
+    display: block;
+    transform: scale(0.9);
+    transition: .2s;
+    box-shadow: 0 0 5px #888;
+    opacity: 0.6;
+}
+.notice>div .bannerFrame li:nth-child(3) a {
+    transform: scale(1);
+    opacity: 1;
+}
+/* .notice>div .bannerFrame li.center a {
+    transform: scale(1);
+} */
+.notice>div .notice_img {
+    width: 100%; height: 420px; 
+    overflow: hidden;
+    position: relative;
+}
+.notice>div .notice_img img {
+    height: 100%;
+    position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+}
+.notice>div .notice_text {
+    width: 100%; height: 80px; 
+    display: flex; align-items: center; 
+    padding: 0 30px;
+    background-color: white;
+}
+.notice>div .notice_text p:nth-child(1) {
+    width: 150px;
+    font-size: 1.4em;
+    font-family: 'LotteMartHappy';
+    border-right: 1px solid #888;
+}
+.notice>div .notice_text p:nth-child(2) {
+    margin-left: 20px;
+    flex: 1;
+}
+.notice>div .notice_text p:nth-child(3) {
+    width: 150px;
+    font-size: 1.2em;
+    font-family: 'LotteMartHappy';
+    color: rgb(255, 200, 0);
+    text-align: right;
+}
+.notice .notice_btn {
+    position: absolute; left: 50%; top: 52%;
+    transform: translate(-50%);
+    width: 95%; max-width: 1200px; height: 70px;
+    z-index: 10;
+    display: flex; justify-content: space-between;
+    align-items: center;
+}
+.notice .notice_btn p {
+    width: 70px; height: 70px;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0 0 5px #888;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: .2s;
+    transform: scale(0.9);
+}
+.notice .notice_btn p:hover {
+    opacity: 1;
+    transform: scale(1);
+}
+.notice .notice_btn p img {
+    height: 100%;
+}
+
+
+
+
+@media (max-width:1000px) {
+    .notice>div {
+        width: 2000px;
+    }    
+    .notice>div .bannerFrame {
+        height: 600px;
+    }
+    .notice>div .notice_img {
+        width: 100%; height: 540px; 
+    }
+    .notice>div .notice_text {
+        height: 60px; 
+        padding: 0 20px;
+    }    
+    .notice>div .notice_text p:nth-child(1) {
+        width: 110px;
+        font-size: 1em;
+    }
+    .notice>div .notice_text p:nth-child(2) {
+        margin-left: 10px;
+        font-size: 0.8em;
+    }
+    .notice>div .notice_text p:nth-child(3) {
+        width: 70px;
+        font-size: 0.9em;
+    }
+
+    .notice>div .notice_img img:last-child {
+        opacity: 0;
+    }
+}
+@media (max-width:700px) {
+    .notice>div {
+        height: calc(100% - 50px);
+    }    
+    .notice .notice_btn {
+        left: 50%; top: 48%;
+    }    
+}
+
+
+
+
+
+
+footer {
+    width: 100%; height: 200px;
+    background-color: #dadada;
+    position: relative;
+    z-index: 500;
+}
+footer::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 135px;
+    position: absolute; top: 0; left: 0;
+    border-bottom: 1px solid #888;
+}
+footer>div {
+    width: 95%; height: 100%; margin: auto;
+    max-width: 1200px; 
+    display: flex;
+    flex-wrap: wrap;
+}
+footer>div>div {
+    z-index: 500;
+}
+footer>div>.footer1 {
+    width: 80%; height: 135px;
+    display: flex; flex-direction: column;
+    justify-content: center;
+}
+footer>div>.footer1 p {
+    font-size: 0.8em;
+    line-height: 1.5;
+}
+footer>div>.footer1 p:nth-child(1) span {
+    display: inline-block;
+    margin-right: 15px;
+    font-weight: bold;
+}
+footer>div>.footer1 p:nth-child(2) {
+    margin: 8px 0;
+}
+footer>div>.footer1 p:nth-child(3) span {
+    margin-right: 15px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+footer>div>.footer1 p:nth-child(3) span b {
+    color: rgba(15, 137, 202, 1);
+}
+footer>div>.footer2 {
+    width: 20%; height: 135px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+footer>div>.footer2 select {
+    width: 100%; height: 45px;
+    padding: 0 20px;
+    border-radius: 30px;
+}
+footer>div>.footer3 {
+    width: 85%; height: 65px;
+    display: flex;
+    align-items: center;
+}
+footer>div>.footer3 img {
+    width: 120px; margin-right: 20px;
+}
+footer>div>.footer3 span {
+    font-weight: bold;
+    font-size: 0.8em;
+}
+footer>div>.footer4 {
+    width: 15%; height: 65px;
+}
+footer>div>.footer4 ul {
+    width: 100%; height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+footer>div>.footer4 ul li {
+    width: 30px; height: 30px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+footer>div>.footer4 ul li img {
+    width: 100%;
+}
+
+@media (max-width:700px) {
+    footer>div>.footer1 {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+    footer>div>.footer2 {
+        display: none;
+    }
+    footer>div>.footer3 {
+        width: 100%;
+        justify-content: center;
+    }
+    footer>div>.footer4 {
+        display: none;
+    }    
+}
+
+
+
+
+
+
+/* fixed dot */
+.bg_dot {
+    width: 100%; max-width: 1200px; height: calc(100% - 120px);
+    position: fixed; bottom: 0; left: 50%;
+    transform: translate(-50%);
+    z-index: 1;
+    opacity: 0;
+    animation: dot_show 1s 2s forwards;
+}
+.bg_dot p {
+    position: absolute;
+    animation: borderAni 10s linear infinite;
+    transition: 1s;
+}
+.bg_dot p:nth-child(1) {
+    width: 550px; height: 550px;
+    background-color: white;
+    top: 50%; left: 100%; transform: translate(-100%, -50%);
+}
+.bg_dot p:nth-child(2) {
+    width: 550px; height: 550px;
+    border-radius: 63% 37% 54% 46% / 55% 48% 52% 45%;
+    background-color: rgba(255, 255, 255, 0.2);
+    top: 50%; right: 0; transform: translateY(-50%);
+    animation-delay: 3s;
+}
+@keyframes borderAni {
+    0%, 100% {border-radius: 63% 37% 54% 46% / 55% 48% 52% 45%;}
+    30% {border-radius: 40% 50% 30% 50% / 60% 50% 38% 45%;}
+    60% {border-radius: 54% 46% 38% 62% / 49% 70% 30% 51%;}
+}
+@keyframes dot_show {
+    0%{opacity: 0;}
+    100% {opacity: 1;}
+}
+
+
+/* dot 위치이동 */
+.bg_dot>div.page-1 p:nth-child(1) {
+    width: 550px; height: 550px;
+    top: 50%; left: 100%; transform: translate(-100%, -50%);
+}
+.bg_dot>div.page-1 p:nth-child(2) {
+    width: 550px; height: 550px;
+    top: 50%; right: 0; transform: translateY(-50%);
+}
+.bg_dot>div.page-2 p:nth-child(1) {
+    top: 50%; left: 50%;transform: translate(-50%) scale(1.1);
+}
+.bg_dot>div.page-2 p:nth-child(2) {
+    width: 280px; height: 280px;
+    top: -150px; right: 0; transform: scale(0.9);
+}
+.bg_dot>div.page-3 p:nth-child(1) {
+    top: -30%; left: 0; transform: translate(-50%) scale(1.1);
+    background-color: rgba(15, 137, 202, 0.6);
+}
+.bg_dot>div.page-3 p:nth-child(2) {
+    width: 280px; height: 280px;
+    top: 100%; right: 0; transform: translateY(-50%) scale(0.9);
+    background-color: rgba(15, 137, 202, 0.2);
+}
+
+@media (max-width:1000px) {
+    .bg_dot p:nth-child(1) {
+        width: 450px; height: 450px;
+        top: 65%; left: 100%; transform: translate(-100%, -50%);
+    }
+    .bg_dot p:nth-child(2) {
+        width: 450px; height: 450px;
+        top: 65%; right: 0; transform: translateY(-50%);
+        animation-delay: 3s;
+    }    
+    .bg_dot>div.page-1 p:nth-child(1) {
+        width: 450px; height: 450px;
+        top: 70%; left: 95%; transform: translate(-100%, -50%);
+    }
+    .bg_dot>div.page-1 p:nth-child(2) {
+        width: 450px; height: 450px;
+        top: 70%; right: 5%; transform: translateY(-50%);
+    }
+    .bg_dot {
+        width: 100%; max-width: 1200px; height: calc(100% - 120px);
+        position: fixed; bottom: 0; left: 50%;
+        transform: translate(-50%);
+        z-index: 1;
+        opacity: 0;
+        animation: dot_show 1s 0s forwards;
+    }
+    .bg_dot>div.page-2 p:nth-child(1) {
+        top: 60%; left: 50%;transform: translate(-50%) scale(1.1);
+    }
+}
+@media (max-width:700px) {
+    .bg_dot p:nth-child(1) {
+        top: 75%; left: 110%; transform: translate(-100%, -50%);
+    }
+    .bg_dot p:nth-child(2) {
+        top: 75%; right: -10%; transform: translateY(-50%);
+    }    
+    .bg_dot>div.page-1 p:nth-child(1) {
+        width: 450px; height: 450px;
+        top: 75%; left: 110%; transform: translate(-100%, -50%);
+    }
+    .bg_dot>div.page-1 p:nth-child(2) {
+        width: 450px; height: 450px;
+        top: 75%; right: -10%; transform: translateY(-50%);
+    }
+
+}

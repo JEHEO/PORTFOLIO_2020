@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOODAGI</title>
+    <!-- <link rel="stylesheet" href="./css/reset.css"> -->
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/fontawesome/css/all.css">
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script type="text/javascript">
+        $(function () {
+            $(".category_title").mouseenter(function () {
+                $(".category_title>div>p").addClass("category_move");
+            });
+            $(".category_title").mouseleave(function () {
+                $(".category_title>div>p").removeClass("category_move");
+            });
+            $(".category_title").click(function () {
+                $(".category_drop").slideToggle();
+            });
+
+
+
+            var intv = setInterval(function () {
+                nextAni();}, 4500);
+            // clearInterval(intv);
+            function nextAni() {
+                $(".banFrame").not(":animated").animate({
+                    "margin-left": "-100%"
+                }, 500, function () {
+                    $(".banFrame li").eq(0).appendTo($(".banFrame"));
+                    $(".banFrame").css("margin-left", "0px");
+                    $(".button_frame li:last-child").prependTo($(".button_frame"));
+                    $(".button_frame li .btn").removeClass(".place");
+                    $(".button_frame li:last-child .btn").addClass(".place")
+                });
+            }
+
+            function prevAni() {
+                $(".banFrame li:last-child").prependTo($(".banFrame"));
+                $(".banFrame").css("margin-left", "-100%");
+                $(".banFrame").not(":animated").animate({"margin-left": "0"}, 500);
+                $(".button_frame li:first-child").appendTo($(".button_frame"));
+                $(".button_frame li .btn").removeClass(".place");
+                $(".button_frame li:first-child .btn").addClass(".place")
+            }
+
+
+            $("#next").click(function () {
+                clearInterval(intv);
+                nextAni();
+                // intv = setInterval(function () {nextAni();}, 4500);
+            });
+            $("#prev").click(function () {
+                clearInterval(intv);
+                prevAni();
+                // intv = setInterval(function () {nextAni();}, 4500);
+            });
+        });
+
+
+
+        $(window).scroll(function () {
+            if ($(this).scrollTop() >= 200 && $(this).scrollTop() < 600) {
+                $(".sale>div>div>div img").addClass("sale_move");
+            } else {
+                $(".sale>div>div>div img").removeClass("sale_move");
+        }
+        });
+
+        $(function () {
+            $(".center_top").click(function () {
+                $(".center_drop").slideToggle();
+            });
+
+        });
+
+    </script>
+</head>
+
+<body>
+    <header>
+        <div class="header_top">
+            <ul class="language">
+                <li title="English"><img src="./img/USA.png" alt="미국국기">USA</li>
+                <li title="Japanese"><img src="./img/Japan.png" alt="일본국기">JAP</li>
+                <li title="Chinese"><img src="./img/China.png" alt="중국국기">CHI</li>
+            </ul>
+            <h1><a href="./index.html">
+                    <img src="./img/goodagi_logo1.png" alt="로고1">
+                    <img src="./img/goodagi_logo2.png" alt="로고2">
+                </a>
+            </h1>
+            <ul class="log">
+                <li><img src="./img/log_1.png" alt="로그인"> 로그인<p></p>
+                </li>
+                <li><img src="./img/log_2.png" alt="회원가입">회원가입<p></p>
+                </li>
+                <li><img src="./img/log_3.png" alt="장바구니">장바구니<p></p>
+                </li>
+                <li class="center_top"><img src="./img/log_4.png" alt="고객센터">고객센터<p></p>
+                    <ul class="center_drop">
+                        <li>공지사항</li>
+                        <li>FAQ</li>
+                        <li>Q&A</li>
+                        <li>구매후기</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <div class="header_bottom">
+            <div>
+                <div class="category">
+                    <div class="category_title">
+                        <div>
+                            <p></p>
+                            <p></p>
+                            <p></p>
+                        </div>
+                        <span>전체 카테고리</span>
+                    </div>
+                    <ul class="category_drop">
+                        <div>
+                            <li><img src="./img/cate_1.png" alt="임산부용품"><a href="#">임산부용품</a>
+                                <ul>
+                                    <li><a href="#">임부복</a></li>
+                                    <li><a href="#">복대/보호대</a></li>
+                                    <li><a href="#">산모패드</a></li>
+                                    <li><a href="#">임산부크림</a></li>
+                                    <li><a href="#">수유용품</a></li>
+                                </ul>
+                            </li>
+                            <li><img src="./img/cate_2.png" alt="출산용품"><a href="#">출산용품</a>
+                                <ul>
+                                    <li><a href="#">이불/담요</a></li>
+                                    <li><a href="#">속싸개/겉싸개</a></li>
+                                    <li><a href="#">손싸개/발싸개</a></li>
+                                    <li><a href="#">배냇저고리</a></li>
+                                    <li><a href="#">방수요커버</a></li>
+                                </ul>
+                            </li>
+                            <li><img src="./img/cate_3.png" alt="아기용품"><a href="#">아기용품</a>
+                                <ul>
+                                    <li><a href="#">젖병/건조대</a></li>
+                                    <li><a href="#">욕실용품</a></li>
+                                    <li><a href="#">식기/수저</a></li>
+                                    <li><a href="#">분유케이스</a></li>
+                                    <li><a href="#">베이비로션</a></li>
+                                    <li><a href="#">장난감</a></li>
+                                    <li><a href="#">아기침대</a></li>
+                                </ul>
+                            </li>
+                            <li><img src="./img/cate_4.png" alt="아기옷"><a href="#">아기옷</a>
+                                <ul>
+                                    <li><a href="#">보온우주복</a></li>
+                                    <li><a href="#">긴팔</a></li>
+                                    <li><a href="#">7부/반팔</a></li>
+                                    <li><a href="#">아기모자</a></li>
+                                    <li><a href="#">양말/신발</a></li>
+                                    <li><a href="#">마스크/가방</a></li>
+                                </ul>
+                            </li>
+                            <li><img src="./img/cate_5.png" alt="유모차/카시트"><a href="#">유모차/카시트</a>
+                                <ul>
+                                    <li><a href="#">브랜드별</a></li>
+                                    <li><a href="#">가격대별</a></li>
+                                    <li><a href="#">다둥이유모차</a></li>
+                                    <li><a href="#">유모차용품</a></li>
+                                    <li><a href="#">카시트용품</a></li>
+                                </ul>
+                            </li>
+                            <li><img src="./img/cate_6.png" alt="선물세트"><a href="#">선물세트</a>
+                                <ul>
+                                    <li><a href="#">임산부용품</a></li>
+                                    <li><a href="#">출산용품</a></li>
+                                    <li><a href="#">아기용품</a></li>
+                                    <li><a href="#">아기옷</a></li>
+                                </ul>
+                            </li>
+                        </div>
+                    </ul>
+                </div>
+                <div class="serch">
+                    <div>
+                        <a href="#">
+                            <img src="./img/serch.png" alt="찾기">
+                        </a>
+                    </div>
+                </div>
+                <div class="event">
+                    <a href="#">이벤트</a>
+                    <a href="#">신상품</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="main">
+        <div class="main_banner">
+            <ul class="banFrame">
+                <li id="banner1"><img src="./img/banner1.png" alt="배너1"></li>
+                <li id="banner2"><img src="./img/banner2.png" alt="배너2"></li>
+                <li id="banner3"><img src="./img/banner3.png" alt="배너3"></li>
+                <li id="banner4"><img src="./img/banner4.png" alt="배너4"></li>
+            </ul>
+        </div>
+        <div class="main_button">
+            <ul class="button_frame">
+                <li class="btn place"><a href="#">1번배너</a></li>
+                <li class="btn" ><a href="#">2번배너</a></li>
+                <li class="btn" ><a href="#">3번배너</a></li>
+                <li class="btn" ><a href="#">4번배너</a></li>
+            </ul>
+        </div>
+        <div class="main_arrow">
+            <p id="prev"><i class="fas fa-chevron-left"></i></p>
+            <p id="next"><i class="fas fa-chevron-right"></i></p>
+        </div>
+    </section>
+    <section class="sale">
+        <div>
+            <div>
+                <h2>오늘의 <b>특가</b></h2>
+                <p><b>~65</b>% OFF</p>
+                <div><img src="./img/sale.png" alt="오늘의특가"></div>
+            </div>
+            <ul>
+                <li><a href="#">
+                        <div class="sale_photo">
+                            <img src="./img/sale1_hover.png" alt="세일상품1">
+                            <img src="./img/sale1.png" alt="세일상품1">
+                        </div>
+                        <p>65%</p>
+                        <div class="sale_text">
+                            <p class="sale_name">에프랑 큐빅 극세사 블랭킷</p>
+                            <p class="sale_price"><del>24,000₩</del>&nbsp; <i class="fas fa-long-arrow-alt-right"></i>&nbsp; <b>8,900₩</b></p>
+                        </div>
+                    </a>
+                </li>
+                <li><a href="#">
+                        <div class="sale_photo">
+                            <img src="./img/sale2_hover.png" alt="세일상품2">
+                            <img src="./img/sale2.png" alt="세일상품2">
+                        </div>
+                        <p>35%</p>
+                        <div class="sale_text">
+                            <p class="sale_name">레이니 편면 내의</p>
+                            <p class="sale_price"><del>26,000₩</del>&nbsp; <i class="fas fa-long-arrow-alt-right"></i>&nbsp; <b>16,900₩</b></p>
+                        </div>
+                    </a>
+                </li>
+                <li><a href="#">
+                        <div class="sale_photo">
+                            <img src="./img/sale3_hover.png" alt="세일상품3">
+                            <img src="./img/sale3.png" alt="세일상품3">
+                        </div>
+                        <p>30%</p>
+                        <div class="sale_text">
+                            <p class="sale_name">큐비앤맘 쁘띠 출산 선물세트</p>
+                            <p class="sale_price"><del>52,000₩</del>&nbsp; <i class="fas fa-long-arrow-alt-right"></i>&nbsp; <b>36,400₩</b></p>
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section class="best">
+        <div>
+            <h2>굳아기 <b>인기상품</b></h2>
+            <ul>
+                <li><a href="#">
+                        <div class="best_photo">
+                            <img src="./img/best1.png" alt="베스트1">
+                        </div>
+                        <p>1</p>
+                        <div class="best_text">
+                            <p>큐비앤맘 솜사탕 짱구 베개</p>
+                            <p>아기의 두상을 예쁘게 만들어주는 용도의 베개</p>
+                            <p>13,300₩</p>
+                        </div>
+                    </a>
+                    <div class="best_hover">
+                        <p><img src="./img/heart.png" alt="찜하기"> 찜하기</p>
+                        <p><img src="./img/cart.png" alt="장바구니"> 장바구니</p>
+                    </div>
+                </li>
+                <li><a href="#">
+                        <div class="best_photo">
+                            <img src="./img/best2.png" alt="베스트2">
+                        </div>
+                        <p>2</p>
+                        <div class="best_text">
+                            <p>마더케이 실리콘 젖병 브러쉬</p>
+                            <p>FDA 규격적합 무독성 실리콘 소재 실리콘 젖병솔</p>
+                            <p>9,980₩</p>
+                        </div>
+                    </a>
+                    <div class="best_hover">
+                        <p><img src="./img/heart.png" alt="찜하기"> 찜하기</p>
+                        <p><img src="./img/cart.png" alt="장바구니"> 장바구니</p>
+                    </div>
+                </li>
+                <li><a href="#">
+                        <div class="best_photo">
+                            <img src="./img/best3.png" alt="베스트3">
+                        </div>
+                        <p>3</p>
+                        <div class="best_text">
+                            <p>아토팜 에센셜 스킨케어 선물세트</p>
+                            <p>아기피부에 꼭 필요한 맞춤 구성</p>
+                            <p>39,800₩</p>
+                        </div>
+                    </a>
+                    <div class="best_hover">
+                        <p><img src="./img/heart.png" alt="찜하기"> 찜하기</p>
+                        <p><img src="./img/cart.png" alt="장바구니"> 장바구니</p>
+                    </div>
+                </li>
+                <li><a href="#">
+                        <div class="best_photo">
+                            <img src="./img/best4.png" alt="베스트4">
+                        </div>
+                        <p>4</p>
+                        <div class="best_text">
+                            <p>더블하트 노리개 젖꼭지</p>
+                            <p>단계별, 크기별 선택 가능한 제품입니다.</p>
+                            <p>6,680₩</p>
+                        </div>
+                    </a>
+                    <div class="best_hover">
+                        <p><img src="./img/heart.png" alt="찜하기"> 찜하기</p>
+                        <p><img src="./img/cart.png" alt="장바구니"> 장바구니</p>
+                    </div>
+                </li>
+            </ul>
+            <button>+ 더보기</button>
+        </div>
+    </section>
+    <section class="new">
+        <h2>굳아기 <b>신상품</b></h2>
+        <ul>
+            <li><a href="#">
+                <p class="circle"></p>
+                    <div class="new_photo">
+                        <img src="./img/new1.png" alt="신상품1">
+                    </div>
+                    <div class="new_text">
+                        <p>폭스수유쿠션</p>
+                        <p>수유의 환경을 보다 편리하고 엄마와 아기 모두를 위한 디자인으로 행복한 수유시간이 될 수 있도록 도와줍니다.</p>
+                        <p>91,000₩</p>
+                        <p>More <i class="fas fa-chevron-circle-right"></i></p>
+                    </div>
+                </a>
+            </li>
+            <li><a href="#">
+                <p class="circle"></p>
+                    <div class="new_photo">
+                        <img src="./img/new2.png" alt="신상품1">
+                    </div>
+                    <div class="new_text">
+                        <p>케이맘 처음 보습 스킨케어</p>
+                        <p>작은 온도 변화에도 달라지는 아기 피부를 지키기 위한 4계절 보습 레시피</p>
+                        <p>11,700₩</p>
+                        <p>More <i class="fas fa-chevron-circle-right"></i></p>
+                    </div>
+                </a>
+            </li>
+        </ul>
+        <button>+ 더보기</button>
+    </section>
+    <div class="slogan">
+        Best choice for baby
+    </div>
+    <section class="review">
+        <h2>베스트 <b>포토리뷰</b></h2>
+        <ul>
+            <li>
+                <div class="review_photo">
+                    <img src="./img/review1.png" alt="리뷰">
+                </div>
+                <div class="review_text">
+                    <p><img src="./img/comma.png" alt=""></p>
+                    <p>검색하다 반해서 백일 촬영때 입히려고 샀어요~ 옷 자체는 맘에 드는데</p>
+                    <p><span>henara</span><span>2020.01.13</span></p>
+                </div>
+                <div class="review_p">
+                <a href="#">
+                    <p><img src="./img/review1_p.png" alt="리뷰제품"></p>
+                    <div>
+                        <p>큐비앤맘 달링 양면 우주복 티셔츠 세트</p>
+                        <p>리뷰 <b>30</b></p>
+                        <p>평점 <b>4.0</b></p>
+                    </div>
+                </a>
+                </div>
+            </li>
+            <li>
+                <div class="review_photo">
+                    <img src="./img/review2.png" alt="리뷰">
+                </div>
+                <div class="review_text">
+                    <p><img src="./img/comma.png" alt=""></p>
+                    <p>아담하고 이쁘네요 낮이나밤에 이불대용으로 아주잘 쓰고있어요^^</p>
+                    <p><span>osqc4744</span><span>2020.01.13</span></p>
+                </div>
+                <div class="review_p">
+                <a href="#">
+                    <p><img src="./img/review2_p.png" alt="리뷰제품"></p>
+                    <div>
+                        <p>에프랑 큐빅 무형광 극세사 블랭킷</p>
+                        <p>리뷰 <b>35</b></p>
+                        <p>평점 <b>5.0</b></p>
+                    </div>
+                </a>
+                </div>
+            </li>
+            <li>
+                <div class="review_photo">
+                    <img src="./img/review3.png" alt="리뷰">
+                </div>
+                <div class="review_text">
+                    <p><img src="./img/comma.png" alt=""></p>
+                    <p>샘플 써본 후 좋아서 구입해서 쓰고있는데 촉촉하니 너무 좋아요</p>
+                    <p><span>osqc4744</span><span>2020.01.07</span></p>
+                </div>
+                <div class="review_p">
+                <a href="#">
+                    <p><img src="./img/review3_p.png" alt="리뷰제품"></p>
+                    <div>
+                        <p>궁중비책 뉴 모이스춰 로션 250ml</p>
+                        <p>리뷰 <b>10</b></p>
+                        <p>평점 <b>5.0</b></p>
+                    </div>
+                </a>
+                </div>
+            </li>
+            <li>
+                <div class="review_photo">
+                    <img src="./img/review4.png" alt="리뷰">
+                </div>
+                <div class="review_text">
+                    <p><img src="./img/comma.png" alt=""></p>
+                    <p>옷 재질이 부드럽고 얇아서 에어컨 틀고 지낼때 입히기 좋아요~</p>
+                    <p><span>nhda5496</span><span>2019.05.20</span></p>
+                </div>
+                <div class="review_p">
+                <a href="#">
+                    <p><img src="./img/review4_p.png" alt="리뷰제품"></p>
+                    <div>
+                        <p>밤부아일랜드 싱글 긴팔 내의 상하</p>
+                        <p>리뷰 <b>25</b></p>
+                        <p>평점 <b>4.5</b></p>
+                    </div>
+                </a>
+                </div>
+            </li>
+
+        </ul>
+        <button>+ 더보기</button>
+    </section>
+    <footer>
+        <div class="footer_top">
+        <div>
+            <div class="f_center">
+                <h3>고객센터</h3>
+                <p><i class="fas fa-phone-alt"></i> 02-2091-1355</p>
+                <p>
+                    <span>평일 : 오전 09:30 ~ 오후 19:00</span>
+                    <span>점심 : 오전 12:00 ~ 오후 13:00</span>
+                    <span>토요일 : 오전 10:00 ~ 오후 15:00</span>
+                    <span>매주 일요일은 휴무입니다</span>
+                </p>
+            </div>
+            <div class="f_bank">
+                <h3>입금정보</h3>
+                <p>기업은행</p>
+                <p>282-061042-04-017</p>
+                <p>예금주 : (주)굳아기</p>
+            </div>
+            <div class="f_store">
+                <h3>매장안내</h3>
+                <p>
+                    <span>02-2091-1355 / 3392-1344</span>
+                    <span>서울 노원구 상계동 65-12, 2층</span>
+                    <span>영업시간 : 오전 10시~오후 6시(토요일 : 3시)</span>
+                    <span>점심시간 : 오전 12시~오후 1시</span>
+                    <span>일요일, 공휴일 휴무</span>
+                </p>
+                <div>
+                    <div>
+                        <a href="https://map.naver.com/v5/search/%EA%B5%B3%EC%95%84%EA%B8%B0/place/11616686?c=14146368.6279012,4532886.8648782,17,0,0,0,dh"><img src="./img/map.png" alt="지도"></a>
+                    </div>
+                    <p>4호선 당고개역 1번출구 도보5분</p>
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="footer_middle">
+        <div>
+            <div><span>회사소개</span><span>이용약관</span><span>개인정보취급방침</span><span>이용안내</span></div>
+            <div class="sns">
+                <div title="facebook">
+                    <img src="./img/facebook.jpg" alt="페이스북">
+                    <img src="./img/facebook_hover.jpg" alt="페이스북">
+                </div>
+                <div title="twitter">
+                    <img src="./img/twitter.jpg" alt="트위터">
+                    <img src="./img/twitter_hover.jpg" alt="트위터">
+                </div>
+                <div title="instagram">
+                    <img src="./img/instagram.jpg" alt="인스타그램">
+                    <img src="./img/instagram_hover.jpg" alt="인스타그램">
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="footer_bottom">
+            <div class="f_logo"><img src="./img/goodagi_f_logo.png" alt="푸터로고"></div>
+            <div class="copyright">
+                <span>고객센터 : <b>02-2091-1355</b></span><span class="none">팩스 : <b>02-930-1344</b></span><br>
+                <span>(주)굳아기</span><span>서울 노원구 상계동 65-12 2층</span><span>대표 : 김진</span><span class="none">사업자등록번호 : 217-81-38156</span><br>
+                <span>개인정보관리책임자 : 김경자</span><span>통신판매업신고 : 2012-서울노원-0491호</span><span class="none">메일문의 : kimjhin@naver.com</span><br>
+                <span class="none">Copyright &copy; 2011 (주)굳아기. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
